@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-11-28T09:36:58.154Z",
-  "count": 194,
+  "updated_at": "2026-11-28T17:52:13.785Z",
+  "count": 189,
   "list": [
+    {
+      "title": "我的新博客主题",
+      "link": "https://hehuang.site/p/hugo-wilderness-theme/",
+      "date": "Sun, 29 Nov 2026 00:00:15 +0800",
+      "description": "好久不见，合荒小站也是大变样了~ &#xA; 让我来慢慢讲述这款新主题：Wilderness——荒野。 &#xA; 一年四换的主题 &#xA; 我一直在想我一次换了四次主题到底在图什么？ &#xA; 我刚建立博客时用的就是很普通的 Stack 。原因很简单——Stack就是优秀，三栏式设计，简约美……总之我在翻 Hugo 主题时，一眼相中的就是它。",
+      "site": "合荒小站",
+      "siteUrl": "https://hehuang.site/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
+    },
     {
       "title": "十一月末记 | 校运会与杂记生活",
       "link": "https://note.redcha.cn/archives/shi-yi-yue-mo-ji-xiao-yun-hui-yu-za-ji-sheng-huo",
@@ -195,7 +204,7 @@
       "title": "“合唱”，我也要参与进去",
       "link": "https://hehuang.site/p/sing-together-with-my-voice/",
       "date": "Sat, 21 Nov 2026 19:28:00 +0800",
-      "description": "我是一个不唱歌的人，甚至不大喜欢音乐。今天是学校艺术节，校星空合唱团在开场演唱了《我合唱的理由有很多》（改编自《我歌唱的理由有很多》）。 &#xA;&#xA; &#xA; 我合唱的理由有很多，因说话，总说错； &#xA; 我合唱的理由有很多，常害羞，找认同； &#xA; 我合唱的理由有很多，表真诚，为爱人…… &#xA; 为排遣，为发泄，为桎梏，为孤独，为承受，为逃走，为永别，为重逢…… &#xA",
+      "description": "我是一个不唱歌的人，甚至不大喜欢音乐。今天是学校艺术节，校星空合唱团在开场演唱了《我合唱的理由有很多》（改编自《我歌唱的理由有很多》）。 &#xA; &#xA; 我合唱的理由有很多，因说话，总说错；",
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
@@ -429,7 +438,7 @@
       "title": "先及格，再满分",
       "link": "https://hehuang.site/p/pass-then-perfect/",
       "date": "Sun, 08 Nov 2026 09:48:00 +0800",
-      "description": "好久不见，我是合荒！ &#xA; 一转眼就到11月份了，最近又没怎么更新博文（断更30天+）。虽然有一方面受限于时间，但又不是仅仅受限于时间。 &#xA; 其实我不是没有话题。我攒了很多想写的话题，也给它们列过行文思路，也写过几句最想表达的话，甚至有些已经开工了。但其中的大多数，都停在了那个开头和一些逻辑混乱的话语上…… &#xA; 每次想接着写，我就忍不住先把前面改到自己满意。结果前面还没有改好",
+      "description": "好久不见，我是合荒！ &#xA; 一转眼就到11月份了，最近又没怎么更新博文（断更30天+）。虽然有一方面受限于时间，但又不是仅仅受限于时间。 &#xA; 其实我不是没有话题。我攒了很多想写的话题，也给它们列过行文思路，也写过几句最想表达的话，甚至有些已经开工了。但其中的大多数，都停在了那个开头和一些逻辑混乱的话语上……",
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
@@ -816,7 +825,7 @@
       "title": "友链朋友圈再次上线",
       "link": "https://hehuang.site/p/friend-circle/",
       "date": "Mon, 05 Oct 2026 09:43:00 +0800",
-      "description": "好久不见啊~ &#xA; 小站也是好起来了，有了友链朋友圈了~ &#xA; 在此，由衷地感谢 白熊 和 BlogsClub 团队 。 &#xA; &#xA; 其实友链朋友圈是个很普遍的项目了，利用自己的服务器或者像 CF worker 这样的产品都能够实现。那我在今年7月份的时候用 CF worker 简单弄了一个，效果不是太好，不久就放弃了。 &#xA; BlogsClub 上有一个关注功能，这",
+      "description": "好久不见啊~ &#xA; 小站也是好起来了，有了友链朋友圈了~ &#xA; 在此，由衷地感谢 白熊 和 BlogsClub 团队 。 &#xA; &#xA; 其实友链朋友圈是个很普遍的项目了，利用自己的服务器或者像 CF worker 这样的产品都能够实现。那我在今年7月份的时候用 CF worker 简单弄了一个，效果不是太好，不久就放弃了。",
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
@@ -852,7 +861,7 @@
       "title": "友谊的暴政",
       "link": "https://hehuang.site/p/friendship-ending-tyranny/",
       "date": "Thu, 01 Oct 2026 09:59:00 +0800",
-      "description": "好久不见，我是合荒~ &#xA; 很久之前，我在 《阶段性朋友》 lcrworld&rsquo;s blog 上写了一篇评论： &#xA; 阶段性朋友很正常，朋友就是在一起互帮互助的，相处起来舒服彼此间有帮助就好，当这个条件被内力（人性格的改变）或者外力（环境迫使的分开）打破，总是会出现分道扬镳。但这段阶段性的友谊是真实存在的，记住它的美好就好。 &#xA; 写完之后，我感觉我整个人快矛盾死了……",
+      "description": "好久不见，我是合荒~ &#xA; 很久之前，我在 《阶段性朋友》 lcrworld&rsquo;s blog 上写了一篇评论： &#xA; 阶段性朋友很正常，朋友就是在一起互帮互助的，相处起来舒服彼此间有帮助就好，当这个条件被内力（人性格的改变）或者外力（环境迫使的分开）打破，总是会出现分道扬镳。但这段阶段性的友谊是真实存在的，记住它的美好就好。",
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
@@ -964,15 +973,6 @@
       "site": "彬红茶日记",
       "siteUrl": "https://note.redcha.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
-    },
-    {
-      "title": "团圆，不过如此",
-      "link": "https://hehuang.site/p/reunion-with-no-feeling/",
-      "date": "Fri, 25 Sep 2026 09:55:00 +0800",
-      "description": "他不总是在中秋节回来，但他的回家成为了我中秋节最期待的事情。 &#xA; 去年中秋，他回来了，又好像没什么感觉； &#xA; 今年中秋，他没回来，有些失落，又很复杂。 &#xA; 团圆是一件矛盾的事情： 它既奢侈又没有什么特别的感觉 。 &#xA; &#xA; 我的父亲自我出生起，就远赴韩国务工了。 &#xA; 早些年，我们常常要隔两三年才能见到一次面，而每次相逢往往又只有短短两周。后来回家的次数",
-      "site": "合荒小站",
-      "siteUrl": "https://hehuang.site/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
     },
     {
       "title": "【日记】最近一些事",
@@ -1569,33 +1569,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1623,15 +1596,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1648,15 +1612,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
