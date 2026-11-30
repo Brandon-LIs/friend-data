@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-11-30T02:48:10.667Z",
+  "updated_at": "2026-11-30T12:39:08.100Z",
   "count": 194,
   "list": [
+    {
+      "title": "“毒教材”重出江湖?人教版九年级下册道法课本封面出现畸形手",
+      "link": "https://lcrworld.xyz/articles/82",
+      "date": "Mon, 30 Nov 2026 12:33:02 GMT",
+      "description": "人教版九年级下册道德与法治课本封面的主要任务的手有六根手指，难道审核教材的时候就没发现么?疑似“毒教材”重出江湖",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
+    {
+      "title": "LiMhy博客系统，也有自己后台APP了",
+      "link": "https://i.lilog.cn/post/post-99580dde4d69ce3b",
+      "date": "Mon, 30 Nov 2026 18:57:00 +0800",
+      "description": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主题选了博客圈彼岸临窗大佬博客开发的OneBlog。他这个主题本身就设计得很用心，当时我在它的基础上魔",
+      "site": "LiMhy'Blog",
+      "siteUrl": "https://i.lilog.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
+    },
     {
       "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
       "link": "https://blog.liseezn.top/1062.html/",
@@ -804,15 +822,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
     },
     {
-      "title": "再谈喜欢",
-      "link": "https://lcrworld.xyz/articles/77",
-      "date": "Sat, 10 Oct 2026 05:23:40 GMT",
-      "description": "喜欢就是喜欢，而喜欢一件事是不应该有压力的。",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
       "title": "网站功能更新以及一些新的想法",
       "link": "https://yyzb.sumora.cn/posts/dwxaft1hY87/",
       "date": "Sat, 10 Oct 2026 08:00:00 +0800",
@@ -1531,15 +1540,6 @@
       "site": "无大人生",
       "siteUrl": "https://blog.wudarensheng.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08110007.webp"
-    },
-    {
-      "title": "LiMhy v4.0 发布：这次终于更稳了",
-      "link": "https://i.lilog.cn/post/177",
-      "date": "Mon, 13 Apr 2026 22:16:00 +0800",
-      "description": "LiMhy v4.0 正式发布了。和 v3.0 相比，这次更新最重要的不是单独新增了某个功能，而是整套系统终于被认真打磨了一轮。很多以前“能用但不够稳”的地方，这次都做了统一修补和升级。这次 v4.0，前台体验更顺了，后台管理更稳了，评论、友链、编辑器、插件生态、深色模式、缓存和性能这些关键链路，都做了一轮比较完整的优化。很多细节问题也被一点点补齐，不再只是“先跑起来”，而是真正朝着长期可用、长期",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
     },
     {
       "title": "基于Cloudflare Pages的纯静态短链",
