@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-01T03:22:49.689Z",
+  "updated_at": "2026-12-01T21:41:43.079Z",
   "count": 189,
   "list": [
+    {
+      "title": "作业帮会员自动续费恶意扣款四个多月，还未展示取消续费渠道，大家避雷！",
+      "link": "https://lcrworld.xyz/articles/83",
+      "date": "Tue, 01 Dec 2026 13:02:01 GMT",
+      "description": "作业帮会员首个月八元购买，有自动续费但是根本找不到管理渠道，导致无法取消，只能在自动续了四个月后在支付宝取消。官方未展示清晰的退订渠道",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
+    {
+      "title": "我利用闲置的虚拟主机做了一个博客穿梭平台",
+      "link": "https://lzh1.cn/wo-li-yong-xian-zhi-de-xu-ni-zhu-ji-zuo-liao-yi-ge-bo-ke-chuan-suo-ping-tai/",
+      "date": "2026-12-01T17:11:59+08:00",
+      "description": "不知道下一个会看到谁，才是开门的乐趣。 我手里还有一台28年到期的虚拟主机，我利用以前开发的emlog的随机访问博客插件修改增加了一些功能做了一个网站起名为开门。 我也不知道网站能不能做下去就注册了一个纯数字的xyz才5块多一年，域名是36023601.xyz，之所以用这个域名是因为域名本身跟门有很大的关系。 域名拆分开是3602和3601，这两个数字是爱情公寓里面主角们住的房间门牌号，就算最后网",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "用 XIAO ESP32-S3 Sense + 3D打印，从零手搓一个智能自行车尾灯（阶段性总结）",
+      "link": "https://wangxinyang.top/archives/zhi-neng-zi-xing-che-wei-deng-xiang-mu-jin-zhan",
+      "date": "Tue, 1 Dec 2026 05:30:07 GMT",
+      "description": "这不是前段时间我在博客里发了一篇有关于”在vs code内使用 Platform IO插件来对Seeed Studio XIAO ESP32-S3 Sense进行开发“的博文嘛 https://www.wangxiny",
+      "site": "wangxinyang",
+      "siteUrl": "https://wangxinyang.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
+    },
+    {
+      "title": "我为什么从Voltip换回了Typeless",
+      "link": "https://xfchannel.top/tech/2026-12-01-%E6%88%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8EVoltip%E6%8D%A2%E5%9B%9E%E4%BA%86Typeless/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "description": "我记得之前写过一篇文章，讲为什么把我手机上的语音输入法换成了 Vlotip。最主要是因为我之前一直在用 Typeless，经常遇到闪退，导致我写了很长的文章全没了。 那我现在为什么要把它下回来呢？主要原因是我之前用的那个实在太难用了。它虽然有内置的语音识别模型和润色模型，而且没有",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "最近使用AI的经历和感受",
       "link": "https://mabbs.github.io/2026/12/01/ai.html",
@@ -363,15 +399,6 @@
       "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
-      "title": "关于deepseek限制移动客户端和网页版用量的看法",
-      "link": "https://xfchannel.top/life/2026-11-17-%E5%85%B3%E4%BA%8Edeepseek%E9%99%90%E5%88%B6%E7%A7%BB%E5%8A%A8%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%92%8C%E7%BD%91%E9%A1%B5%E7%89%88%E7%94%A8%E9%87%8F%E7%9A%84%E7%9C%8B%E6%B3%95/",
-      "date": "2026-11-17T00:00:00.000Z",
-      "description": "今天写博客啊，最近deepseek客户端还有网页端它的限制，因为最近闹得特别火嘛，我也写一篇。 来简单解释说一下，给不知道的人说一下怎么回事啊。因为最近deepseek官方说最近把网页端以及客户端啊做了那么些限制，最大限制是1M。具体情况也不了解，因为我的账号没有被限制啊，可能是",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
-    },
-    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -397,15 +424,6 @@
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
-    },
-    {
-      "title": "用 CNB + 帽子云，把静态博客跑起来",
-      "link": "https://lzh1.cn/yong-cnb-mao-zi-yunba-jing-tai-bo-ke-pao-qi-lai/",
-      "date": "2026-11-15T15:21:19+08:00",
-      "description": "国外那几个 Git 仓库 + Cloudflare + Netlify 的组合，国内访问越来越抽风，有时候页面能打开但 Webhook 死活不通，构建状态转半天没反应而且用户访问也不友好。加上Makers 商业化不再按照次数计费后，我把手上的静态站部署到了 CNB 存代码、跑构建，帽子云托管页面。 ：代码在 CNB，页面在帽子云，国内访问稳，静态站免费。 不买服务器，不配 Nginx，不自己管证书",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "Zeabur将关停！20个应用迁移1Panel实战复盘（含官方迁移Agent教程）",
@@ -768,15 +786,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
     },
     {
-      "title": "博客系统 v3.1 更新日志：安全加固 · 登录体系 · 评论焕新",
-      "link": "https://lcrworld.xyz/articles/78",
-      "date": "Mon, 12 Oct 2026 14:23:04 GMT",
-      "description": "v3.0 上线后第一个月：安全加固、LCR ID 多平台登录、评论等级与称号体系、全站搜索扩展、主题插件与静态页托管。",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
       "title": "『插件』plugin-BlogsClub-OAuth发布啦",
       "link": "https://blog.byside.top/archives/20261011_1",
       "date": "Sun, 11 Oct 2026 07:38:49 GMT",
@@ -802,15 +811,6 @@
       "site": "拥抱日出的小屋",
       "siteUrl": "https://blog.byside.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
-    },
-    {
-      "title": "国庆回贵州老家：赶集、山野，还有那些熟悉的生活",
-      "link": "https://wangxinyang.top/archives/guo-qing-hui-gui-zhou-zhuan-liao-yi-quan",
-      "date": "Sat, 10 Oct 2026 07:23:36 GMT",
-      "description": "引言 国庆期间，因为姑姑结婚，我回了一趟贵州遵义绥阳老家。 我的老家在一个藏于群山之间的小地方。每次回去，都要翻过绵延的大山，走过弯弯曲曲的山路，才能慢慢抵达熟悉的小乡镇。这里没有大城市的繁华，却有满山的绿色、清澈的溪流、藏在林间的各种山货，还有许多只有真正走进当地生活，才能体会到的日常。 这次回乡",
-      "site": "wangxinyang",
-      "siteUrl": "https://wangxinyang.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
     },
     {
       "title": "网站功能更新以及一些新的想法",
