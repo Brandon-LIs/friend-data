@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-11-30T12:39:08.100Z",
-  "count": 194,
+  "updated_at": "2026-12-01T03:22:49.689Z",
+  "count": 189,
   "list": [
+    {
+      "title": "最近使用AI的经历和感受",
+      "link": "https://mabbs.github.io/2026/12/01/ai.html",
+      "date": "2026-12-01T00:00:00+08:00",
+      "description": "审稿意见原文",
+      "site": "Mayx的博客",
+      "siteUrl": "https://mabbs.github.io",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08150008.webp"
+    },
     {
       "title": "“毒教材”重出江湖?人教版九年级下册道法课本封面出现畸形手",
       "link": "https://lcrworld.xyz/articles/82",
@@ -10,15 +19,6 @@
       "site": "lcrworld's Blog",
       "siteUrl": "https://lcrworld.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
-      "title": "LiMhy博客系统，也有自己后台APP了",
-      "link": "https://i.lilog.cn/post/post-99580dde4d69ce3b",
-      "date": "Mon, 30 Nov 2026 18:57:00 +0800",
-      "description": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主题选了博客圈彼岸临窗大佬博客开发的OneBlog。他这个主题本身就设计得很用心，当时我在它的基础上魔",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
     },
     {
       "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
@@ -109,15 +109,6 @@
       "site": "林子浩的日记",
       "siteUrl": "https://lzh1.cn/",
       "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
-      "title": "日子和谁过都一样吗？",
-      "link": "https://i.lilog.cn/post/209",
-      "date": "Fri, 27 Nov 2026 16:11:00 +0800",
-      "description": "快两三个月没更新博文了。 这段时间也没忙什么，哈哈。每天照旧吃喝玩睡，玩困了就睡，睡到自然醒。我和女朋友就这样过着俩人佛系玩家的日子，一年又快过去了。不知不觉，我们在一起也四年了，最开始我们是网上认识的，她进了我的业务群，那时我还在读书，她也算我的消费客户，当时因为工作室业务需要，我做私域，从公众号转化，创建了有四十多个满员群，就这样我们认识到奔线，然后...哈哈，时间过得还挺快。她每天起得比我早",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
     },
     {
       "title": "tailscale内嵌singbox指南，解决代理和ts无法共存的问题",
@@ -1146,15 +1137,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100002.webp"
     },
     {
-      "title": "LiMhy博客系统 v5.0 发布：把前面没顾上的细节，一项项补上了",
-      "link": "https://i.lilog.cn/post/205",
-      "date": "Tue, 01 Sep 2026 20:46:00 +0800",
-      "description": "LiMhy v5.0 发布了。这次没有急着做一个“看起来很大”的新版本，而是把安全、评论、后台、写作和前台互动里那些前面没顾上的小地方，重新认真做了一遍。",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
-    },
-    {
       "title": "Vibe Coding 新体验（2）",
       "link": "https://mabbs.github.io/2026/09/01/vibe-coding2.html",
       "date": "2026-09-01T00:00:00+08:00",
@@ -1452,24 +1434,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
-      "title": "7月你好，也该继续记录生活了",
-      "link": "https://i.lilog.cn/post/199",
-      "date": "Wed, 01 Jul 2026 18:52:00 +0800",
-      "description": "时间过得好快，不知不觉又来到新的一个月了，7月你好。 上次写生活文，还是6月初的事情。最近翻了一下，发现现在确实没有以前刚开始折腾博客时那么勤快了。以前好像有点什么事情都会写一篇，换个主题、改个功能、吃顿饭，甚至只是后台哪里不顺手，都想记录一下。现在反而经常是想写，但想着想着就放下了。 前几天我回看旧博客“李的日志”的统计，博客运行已经有460天了，但生活记录文也就只写了三十多篇。从2025年7月",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
-    },
-    {
-      "title": "Vibe Coding新体验",
-      "link": "https://mabbs.github.io/2026/07/01/vibe-coding.html",
-      "date": "2026-07-01T00:00:00+08:00",
-      "description": "All in AI!",
-      "site": "Mayx的博客",
-      "siteUrl": "https://mabbs.github.io",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08150008.webp"
-    },
-    {
       "title": "💬静态博客评论系统对比指南",
       "link": "https://ttquk.github.io/2026/06/27/%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E5%AF%B9%E6%AF%94%E6%8C%87%E5%8D%97/",
       "date": "2026-06-27T20:30:00.000Z",
@@ -1486,15 +1450,6 @@
       "site": "TT清沫uk",
       "siteUrl": "https://ttquk.netlify.app",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100007.webp"
-    },
-    {
-      "title": "当博客开始被 Bot 接管",
-      "link": "https://i.lilog.cn/post/178",
-      "date": "Tue, 19 May 2026 14:44:00 +0800",
-      "description": "把后台权限交给 Bot 之后，博客第一次不再只是“我在写”，而是变成了“我在授权、我在判断、我在定义边界”。这不是科幻，是一次很现实的站长实验。",
-      "site": "LiMhy'Blog",
-      "siteUrl": "https://i.lilog.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160005.webp"
     },
     {
       "title": "WTF！小米MiMo送百万亿Token!",
