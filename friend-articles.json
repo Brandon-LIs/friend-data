@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-01T21:41:43.079Z",
+  "updated_at": "2026-12-02T17:07:41.195Z",
   "count": 189,
   "list": [
+    {
+      "title": "所有有以下行为的早恋的人都是傻福",
+      "link": "https://lcrworld.xyz/articles/84",
+      "date": "Wed, 02 Dec 2026 15:06:34 GMT",
+      "description": "所有这样早恋的人都是傻福",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
+    {
+      "title": "我换了一个评论区",
+      "link": "https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/",
+      "date": "2026-12-02T12:26:35+08:00",
+      "description": "原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
     {
       "title": "作业帮会员自动续费恶意扣款四个多月，还未展示取消续费渠道，大家避雷！",
       "link": "https://lcrworld.xyz/articles/83",
@@ -390,15 +408,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
-      "title": "我做了一个博客论坛",
-      "link": "https://lzh1.cn/wo-zuo-liao-yi-ge-bo-ke-lun-tan/",
-      "date": "2026-11-17T19:41:30+08:00",
-      "description": "前几天突然发现清雨博客有个论坛扩展还可以前后端分离单独成一个站，我正好有个免费的虚拟主机就拿来做论坛了，扩展自带的风格不好看就仿了一下DZX5的主题。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -772,15 +781,6 @@
       "link": "https://lcrworld.xyz/articles/80",
       "date": "Wed, 14 Oct 2026 02:00:01 GMT",
       "description": "后端全部 274 个接口迁移到 Go，接口吞吐提升 5~11 倍，服务器可用内存释放约 430MB；新增多数据库支持（SQLite/MySQL/PostgreSQL）与网易云直连。",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
-      "title": "博客系统 v3.2 更新日志：首屏 10 秒到 1 秒 · AI 知识库 · 后台六大页面",
-      "link": "https://lcrworld.xyz/articles/79",
-      "date": "Tue, 13 Oct 2026 10:01:00 GMT",
-      "description": "首屏从 10 秒降到 1 秒内、LCR AI 站内知识库问答上线、后台新增环境变量/Skill中心/Prompt管理/邮件记录等六大页面、友链自动排名与评论三套表情。",
       "site": "lcrworld's Blog",
       "siteUrl": "https://lcrworld.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
