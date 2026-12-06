@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-06T00:42:06.937Z",
-  "count": 189,
+  "updated_at": "2026-12-06T08:24:12.115Z",
+  "count": 188,
   "list": [
+    {
+      "title": "警惕“一刀切” 驳谣言与造谣",
+      "link": "https://lcrworld.xyz/articles/86",
+      "date": "Sun, 06 Dec 2026 01:45:25 GMT",
+      "description": "对所有事“一刀切”，只会适得其反。",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
+    {
+      "title": "一个由AI自动收录文章引起的风波，博客雷达文章收录",
+      "link": "https://xfchannel.top/life/2026-12-06-%E4%B8%80%E4%B8%AA%E7%94%B1AI%E8%87%AA%E5%8A%A8%E6%94%B6%E5%BD%95%E6%96%87%E7%AB%A0%E5%BC%95%E8%B5%B7%E7%9A%84%E9%A3%8E%E6%B3%A2/",
+      "date": "2026-12-05T16:00:00.000Z",
+      "description": "说实话，博客毕竟博客雷达并没有收录我的网站，而且我觉得 AI 也没什么理由收录我。 但一个个的，点视也跟他们没有什么关系。写吧，反正我也有在这个时间里面，我也有一定参与度嘛。 首先说一下博客雷达是什么东西。博客雷达就是一个 AI 自动收录博客和聚合站的东西。 聚合站多的是，但博客",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑",
       "link": "https://bk.zhaozhiqiang.pw/1812.html",
@@ -345,15 +363,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
-      "title": "这三个月来我的Linux使用史",
-      "link": "https://xfchannel.top/tech/2026-11-22/",
-      "date": "2026-11-22T00:00:00.000Z",
-      "description": "大家好啊，我是小芬，今天又来给大家写博客了。 主要是现在已经快 11 月底，我使用那个系统马上也快 3 个月了。这 3 个月里我用了 3 个系统，没错，是 3 个系统，基本上可以说是一个月一换，但实际上算下来的话并不是，后面再慢慢讲。 Debian这在我心中其实挺矛盾的。Debi",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
-    },
-    {
       "title": "今天过生日啦!",
       "link": "https://ttquk.github.io/2026/11/21/birthday/",
       "date": "2026-11-21T23:25:00.000Z",
@@ -631,15 +640,6 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
-      "title": "闲鱼小法庭赢了",
-      "link": "https://lcrworld.xyz/articles/81",
-      "date": "Thu, 05 Nov 2026 12:43:55 GMT",
-      "description": "前两天花216买了一块Applewatch，今天到手后发现背面玻璃已经碎了，和卖家扯皮了几句被他“告”上了法庭，结果下午就赢了",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
     },
     {
       "title": "嗯，对，14天后期中考，我应该得要好好学习了吧（）",
@@ -1117,15 +1117,6 @@
       "site": "Mimosa的小屋",
       "siteUrl": "https://loneapex.cn/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120009.webp"
-    },
-    {
-      "title": "【日记】高三第一周",
-      "link": "https://notes.iamcrl.cn/posts/first-week-of-senior-year/",
-      "date": "Sun, 06 Sep 2026 15:27:53 GMT",
-      "description": "新老师 # 新学期一开学，班上的任课老师几乎全换了，只有政治老师没动。新换来的老师都是刚带完高三毕业班下来的，教学水平比高一高二的老师高出不少。我们班也沾了光，被称为所谓的“次重点班”——大部分任课老师同时也在重点班任教，配置几乎和重点班一样。 新舍友 # 由于今年的高三新建立了“春苗班”，也就是春招班，他们要单独住一个宿舍，导致我们的宿舍申请表填不满，我和一个同学被分到了另一个班的宿舍，也就是说",
-      "site": "睿朗的小窝",
-      "siteUrl": "https://iamcrl.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
       "title": "给静态博客文章添加Lottie表情包",
