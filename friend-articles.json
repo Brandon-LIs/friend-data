@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-06T17:20:59.490Z",
-  "count": 178,
+  "updated_at": "2026-12-06T23:31:13.600Z",
+  "count": 169,
   "list": [
+    {
+      "title": "2027上半年友链申请要求及标准",
+      "link": "https://lcrworld.xyz/articles/87",
+      "date": "Sun, 06 Dec 2026 22:11:57 GMT",
+      "description": "您好，感谢您向lcrblog申请友链，您的支持是我继续创作的动力！不过，为了营造清朗网络空间，传播正能量，让友链都是真正的朋友，lcrblog制定了“2027上半年友链申请要求及标准”，还请你耐心阅读，确认符合要求后再提交哦~常规审核标准1.您的网站不得包含任何违反中国大陆法律，不符合社会主义核心价值观的内容2.您的网站不得发布任何色情、暴力、恐怖、分裂、违法的网络代理、侵犯著作权、恐吓、过激言语",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
+    {
+      "title": "【投稿】261201周二有感",
+      "link": "https://notes.iamcrl.cn/posts/261201-tuesday-thoughts/",
+      "date": "Sun, 06 Dec 2026 21:00:00 GMT",
+      "description": "本文为朋友投稿。 投稿者：CANILLE 好久没写了，一时不知道写什么。 我最近在想一些东西，关于我自己的吧。我的性格怎么说呢？别人眼里的我是个很好的人，对人很热情，也很照顾他人的感受（这是别人眼里的我）。我也许的确如此吧，但是在一个环境待久了之后，对人和事物熟悉了之后，我才开始注意自己的情绪。 我之前不是特别在意别人说我什么坏话，甚至冒犯我，我也不会有什么脾气去说，一直都是容忍吧。我觉得只要我能",
+      "site": "睿朗的小窝",
+      "siteUrl": "https://iamcrl.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
+    },
     {
       "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
       "link": "https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/",
@@ -199,15 +217,6 @@
       "site": "Mayx的博客",
       "siteUrl": "https://mabbs.github.io",
       "avatar": "https://jsd.oopss.top/uploads/2026/08150008.webp"
-    },
-    {
-      "title": "“毒教材”重出江湖?人教版九年级下册道法课本封面出现畸形手",
-      "link": "https://lcrworld.xyz/articles/82",
-      "date": "Mon, 30 Nov 2026 12:33:02 GMT",
-      "description": "人教版九年级下册道德与法治课本封面的主要任务的手有六根手指，难道审核教材的时候就没发现么?疑似“毒教材”重出江湖",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
     },
     {
       "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
@@ -1047,15 +1056,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100002.webp"
     },
     {
-      "title": "游玩日记·第三期",
-      "link": "https://blog.weasel6.cn/posts/life-third/",
-      "date": "Sun, 13 Sep 2026 13:49:00 GMT",
-      "description": "无聊的主包记录最近吃吃喝喝的放纵生活",
-      "site": "黄鼠狼的树洞",
-      "siteUrl": "https://blog.weasel6.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
-    },
-    {
       "title": "【26年36周记】军训 &#038; 高一开学",
       "link": "https://www.haoyu233.com/2693.html",
       "date": "Sat, 12 Sep 2026 17:49:55 +0000",
@@ -1083,15 +1083,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120009.webp"
     },
     {
-      "title": "给静态博客文章添加Lottie表情包",
-      "link": "https://blog.weasel6.cn/posts/lottie/",
-      "date": "Sun, 06 Sep 2026 10:09:00 GMT",
-      "description": "博客增添了新玩意儿，折腾不止~",
-      "site": "黄鼠狼的树洞",
-      "siteUrl": "https://blog.weasel6.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
-    },
-    {
       "title": "Vibe Coding 新体验（2）",
       "link": "https://mabbs.github.io/2026/09/01/vibe-coding2.html",
       "date": "2026-09-01T00:00:00+08:00",
@@ -1110,15 +1101,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.jpg"
     },
     {
-      "title": "分享19首这几年喜欢的国漫音乐",
-      "link": "https://blog.weasel6.cn/posts/music-cartoon/",
-      "date": "Fri, 28 Aug 2026 13:12:00 GMT",
-      "description": "19首国漫音乐，重温追番时那些热血沸腾、戳心动容的专属记忆",
-      "site": "黄鼠狼的树洞",
-      "siteUrl": "https://blog.weasel6.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
-    },
-    {
       "title": "三个小工具，三个小问题",
       "link": "https://mingblog.site/posts/recent-side-projects/",
       "date": "Thu, 27 Aug 2026 00:00:00 GMT",
@@ -1135,15 +1117,6 @@
       "site": "Sunrise.博客",
       "siteUrl": "https://wowtang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120008.webp"
-    },
-    {
-      "title": "《斩神之凡尘神域Ⅱ》观后感",
-      "link": "https://blog.weasel6.cn/posts/cartoon-zhanshen2/",
-      "date": "Tue, 25 Aug 2026 10:36:00 GMT",
-      "description": "制作在线，剧情注水，前半季耍帅凹造型，后半程才找回第一季的味道",
-      "site": "黄鼠狼的树洞",
-      "siteUrl": "https://blog.weasel6.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
     },
     {
       "title": "近期计划",
@@ -1171,15 +1144,6 @@
       "site": "Sunrise.博客",
       "siteUrl": "https://wowtang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120008.webp"
-    },
-    {
-      "title": "游玩日记·第二期",
-      "link": "https://blog.weasel6.cn/posts/life-second/",
-      "date": "Wed, 19 Aug 2026 11:16:00 GMT",
-      "description": "记录近期日常：广州返程被导航坑到错过城际、游戏抽卡欧气爆棚、七夕与老婆吃烧烤",
-      "site": "黄鼠狼的树洞",
-      "siteUrl": "https://blog.weasel6.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
     },
     {
       "title": "看了《主持人大赛（新闻主播季）》的一些小感想",
@@ -1315,15 +1279,6 @@
       "site": "YuJing的记忆终端",
       "siteUrl": "https://www.yujingblog.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
-    },
-    {
-      "title": "BlogsClub二周年快乐",
-      "link": "https://blog.elysium-stack.cn/posts/bc-2nd-anniversary/",
-      "date": "Wed, 22 Jul 2026 15:37:00 GMT",
-      "description": "BlogsClub二周年快乐，迟来的庆贺文与纪念品返图！",
-      "site": "ElysiumStack",
-      "siteUrl": "https://blog.elysium-stack.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
     },
     {
       "title": "今天是0721哦，Ciallo～(∠・ω< )⌒☆",
@@ -1479,15 +1434,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
-      "title": "明日方舟终末地工具站汇总",
-      "link": "https://blog.elysium-stack.cn/posts/arknights-endfield-tools/",
-      "date": "Thu, 22 Jan 2026 11:19:00 GMT",
-      "description": "汇总明日方舟终末地相关工具网站，涵盖协议终端、基质规划器、量化计算器、排轴终端、互动地图、剧情检索、一图流、拼图解密、Wiki及MAA小助手等实用资源",
-      "site": "ElysiumStack",
-      "siteUrl": "https://blog.elysium-stack.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
-    },
-    {
       "title": "🌌 最终测试：超弦虚空接口",
       "link": "https://lemonadorable.github.io/blog/test-mdx",
       "date": "Sat, 10 Jan 2026 00:00:00 GMT",
@@ -1515,15 +1461,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "告别2025 迎接2026",
-      "link": "https://blog.elysium-stack.cn/posts/happy-new-year-2026/",
-      "date": "Mon, 29 Dec 2025 17:19:00 GMT",
-      "description": "2025年终总结，回顾博客建设、情感生活、明日方舟、旅行与演唱会等",
-      "site": "ElysiumStack",
-      "siteUrl": "https://blog.elysium-stack.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
-    },
-    {
       "title": "2025年末总结",
       "link": "https://whitebear.im/archives/22/",
       "date": "Wed, 17 Dec 2025 13:56:00 +0000",
@@ -1533,15 +1470,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
-      "title": "2025.12.2 祝我生日快乐",
-      "link": "https://blog.elysium-stack.cn/posts/birthday-20251202/",
-      "date": "Tue, 02 Dec 2025 12:02:00 GMT",
-      "description": "生日感悟——学会与自己和解、学会珍惜、学会告别",
-      "site": "ElysiumStack",
-      "siteUrl": "https://blog.elysium-stack.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
-    },
-    {
       "title": "Uptime Kuma美化代码",
       "link": "https://www.memxb.top/archives/922",
       "date": "Sat, 01 Nov 2025 10:12:16 +0000",
@@ -1549,15 +1477,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "Elysium-Meting-Api公益服务",
-      "link": "https://blog.elysium-stack.cn/posts/elysium-meting-api/",
-      "date": "Sat, 11 Oct 2025 18:15:00 GMT",
-      "description": "基于Meting-API自建的公开音乐API服务，支持网易云、QQ音乐等多平台搜索与播放链接获取",
-      "site": "ElysiumStack",
-      "siteUrl": "https://blog.elysium-stack.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
     },
     {
       "title": "为你的站点提速之开启BBR减少丢包",
