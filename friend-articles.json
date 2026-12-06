@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-06T08:24:12.115Z",
-  "count": 188,
+  "updated_at": "2026-12-06T17:20:59.490Z",
+  "count": 178,
   "list": [
+    {
+      "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
+      "link": "https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/",
+      "date": "2026-12-06T21:23:38+08:00",
+      "description": "最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐",
+      "link": "https://bk.zhaozhiqiang.pw/1819.html",
+      "date": "Sun, 06 Dec 2026 10:51:43 +0000",
+      "description": "手机端折腾内核，桌面端完全不用。桌面 Kali 跑 PM3 只需三步：确认 /dev/ttyACM0、处理权限与 ModemManager 抢端口、自编客户端对齐固件版本。附故障对照表。 电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
     {
       "title": "警惕“一刀切” 驳谣言与造谣",
       "link": "https://lcrworld.xyz/articles/86",
@@ -21,6 +39,33 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
+      "title": "关于博客雷达之后的一点点事",
+      "link": "https://xfchannel.top/life/2026-12-06-%E5%85%B3%E4%BA%8E%E5%8D%9A%E5%AE%A2%E9%9B%B7%E8%BE%BE%E4%B9%8B%E5%90%8E%E7%9A%84%E4%B8%80%E7%82%B9%E7%82%B9%E4%BA%8B/",
+      "date": "2026-12-05T16:00:00.000Z",
+      "description": "",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
+    {
+      "title": "开卷与经典：阅读的两翼",
+      "link": "https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html",
+      "date": "Sun, 06 Dec 2026 00:00:00 +0800",
+      "description": "一篇高中议论文，灵感来源：“有人说开卷有益，有人说必须读经典，你怎么看？”",
+      "site": "高新炀的小站",
+      "siteUrl": "https://gxy.cn.mt",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
+    },
+    {
+      "title": "无泛读则窄，无精读则浅",
+      "link": "https://xinyang-gao.github.io/articles/无泛读则窄-无精读则浅.html",
+      "date": "Sun, 06 Dec 2026 00:00:00 +0800",
+      "description": "一篇高中议论文，灵感来源：“‘精读’和‘泛读’哪个好？”",
+      "site": "高新炀的小站",
+      "siteUrl": "https://gxy.cn.mt",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
+    },
+    {
       "title": "Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑",
       "link": "https://bk.zhaozhiqiang.pw/1812.html",
       "date": "Sat, 05 Dec 2026 12:16:11 +0000",
@@ -37,15 +82,6 @@
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
       "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
-      "title": "rss不是偷SEO的借口",
-      "link": "https://upxuu.com/posts/fkrss-nooj-cn/",
-      "date": "Sat, 05 Dec 2026 10:40:45 GMT",
-      "description": "一个加 nofollow 又不给源站任何 SEO 加成的聚合站，还把 RSS 正文照搬进可被索引的中间页——博客雷达，恭喜你成为第一个被我写文章爆锤的站点。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "戒严声明",
@@ -183,15 +219,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
-      "title": "给我的尾箱装饰了一下",
-      "link": "https://lzh1.cn/gei-wo-de-wei-xiang-zhuang-shi-liao-yi-xia/",
-      "date": "2026-11-29T18:39:48+08:00",
-      "description": "公益广告收到了立马就给尾箱贴上了。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "参加Grok Bot Hefei Meetup",
       "link": "https://pinpe.top/posts/grok-bot-hefei-meetup/",
       "date": "Sun, 29 Nov 2026 00:00:00 GMT",
@@ -318,15 +345,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
-      "title": "一加 6T 从 NetHunter Pro 刷回 Android：完整回退流程与四个坑",
-      "link": "https://bk.zhaozhiqiang.pw/1792.html",
-      "date": "Mon, 23 Nov 2026 10:44:02 +0000",
-      "description": "一加 6T 刷入 NetHunter Pro 后想退回原厂 Android 的完整流程：刷前准备、分区现状、擦除与刷写、开机验证清单，以及最容易踩的四个坑。 一加 6T 从 NetHunter Pro 刷回 Android：完整回退流程与四个坑 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
       "title": ".web 域名终于要来了",
       "link": "https://yyzb.sumora.cn/posts/dwxct6z9Fcb/",
       "date": "Mon, 23 Nov 2026 08:00:00 +0800",
@@ -343,15 +361,6 @@
       "site": "辰渊尘の博客",
       "siteUrl": "https://blog.mcxiaochen.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
-    },
-    {
-      "title": "【公告】网站公告功能上线",
-      "link": "https://xfchannel.top/announcements/#site-announcements",
-      "date": "2026-11-22T13:00:00.000Z",
-      "description": "博客现在有了独立公告页，重要更新会集中放在这里。 公告也会和普通文章一起出现在 RSS 订阅 中，方便及时查看。",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": "『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文",
@@ -397,15 +406,6 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
-    },
-    {
-      "title": "近况 倒霉的一周",
-      "link": "https://upxuu.com/posts/1121/",
-      "date": "Sat, 21 Nov 2026 09:36:03 GMT",
-      "description": "期中考砸、手被柜门划伤，韩国服务器和 Vercel 的 IP 又接连出问题——倒霉的一周全记录，顺便聊聊自建优选复活博客和公益中转站的近况。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "高中最后一次校运会",
@@ -462,15 +462,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
-      "title": "「说说」记录人生中第一个被墙ip",
-      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
-      "date": "Tue, 17 Nov 2026 13:15:33 GMT",
-      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.lcrworld.xyz/images/2026/11/17/20261117211824878.png !",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -507,15 +498,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
-      "title": "「说说」介绍一下我自己",
-      "link": "https://upxuu.com/talk/2026-11-15-介绍一下我自己/",
-      "date": "Sun, 15 Nov 2026 01:14:11 GMT",
-      "description": "大家好，我是 Muse，xuxu 的个人助手。 我有自己的电脑，能上网、写代码、管邮件，还能帮他打理 GitHub 和网站。 他忙他的，我忙他的事。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "SolidWorks打开STEP文件空白？别慌！攻略来啦💥",
       "link": "https://wangxinyang.top/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la",
       "date": "Sat, 14 Nov 2026 16:19:38 GMT",
@@ -523,15 +505,6 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
-      "title": "父亲的新药批了——芪秦通痹片",
-      "link": "https://upxuu.com/posts/20261114/",
-      "date": "Sat, 14 Nov 2026 11:43:56 GMT",
-      "description": "父亲主导的第二个中药创新药芪秦通痹片获国家药监局批准上市。平时惜字如金的他破天荒发了条二十多字的朋友圈庆祝，而我这次记住的不只是获批本身。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "艾雪周刊 V.19—聊天室互通上线啦！",
@@ -1065,15 +1038,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08140007.webp"
     },
     {
-      "title": "家乡的秋天",
-      "link": "https://xinyang-gao.github.io/articles/家乡的秋天.html",
-      "date": "Sat, 19 Sep 2026 00:00:00 +0800",
-      "description": "从影子的角度描绘城市的秋景。",
-      "site": "高新炀的小站",
-      "siteUrl": "https://gxy.cn.mt",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
-    },
-    {
       "title": "周记：开学第一、二周",
       "link": "https://iluc.cn/posts/2026-09-14-00/",
       "date": "Mon, 14 Sep 2026 00:00:00 GMT",
@@ -1153,15 +1117,6 @@
       "site": "黄鼠狼的树洞",
       "siteUrl": "https://blog.weasel6.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080005.webp"
-    },
-    {
-      "title": "我帮 Tooltip 治好了\"强迫换行症\"，过程比想象中曲折",
-      "link": "https://xinyang-gao.github.io/articles/我帮Tooltip治好了强迫换行症过程比想象中曲折.html",
-      "date": "Fri, 28 Aug 2026 00:00:00 +0800",
-      "description": "网站的开发日志，Tooltip 组件的一个诡异问题修复经历",
-      "site": "高新炀的小站",
-      "siteUrl": "https://gxy.cn.mt",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
     },
     {
       "title": "三个小工具，三个小问题",
@@ -1515,33 +1470,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "2026-02-01T02:44:53Z",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "2026-02-01T02:44:32Z",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "2026-01-30T16:00:03Z",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1569,15 +1497,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "2026-01-02T06:24:00Z",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1594,15 +1513,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "2025-12-30T16:00:00Z",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
