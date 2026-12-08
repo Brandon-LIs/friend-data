@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-07T15:56:52.268Z",
-  "count": 179,
+  "updated_at": "2026-12-08T04:45:35.075Z",
+  "count": 174,
   "list": [
+    {
+      "title": "失眠",
+      "link": "https://xice.cx/posts/sleepless/",
+      "date": "2026-12-07T16:00:00.000Z",
+      "description": "实话说，失眠真是人生中最痛苦的事情之一 跟我熟的人可能知道，我的工作是欧美公司remote，导致我经常半夜起来电话会议，长时间下来我身体早就适应了这种作息了，现在改做其他的之后，我的身体反而适应不过来了 我从2025年11月就说要调整作息，这都2026年12月了，依旧是没调过来，很无奈啊 你大概也猜到了，是的现在是2026年12月8日凌晨2点15，我又失眠了 我在床上翻来覆去睡不着那叫一个难受啊，",
+      "site": "Chongxiの咖啡屋",
+      "siteUrl": "https://xice.cx/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160008.webp"
+    },
     {
       "title": "把几个 AI 拉进同一个群里干活？开源工具 AgentCrew 上手体验",
       "link": "https://wangxinyang.top/archives/ba-ji-ge-ai-la-jin-tong-yi-ge-qun-li-gan-huo-kai-yuan-gong-ju-agentcrew-shang-shou-ti-yan",
@@ -28,15 +37,6 @@
       "site": "睿朗的小窝",
       "siteUrl": "https://iamcrl.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
-    },
-    {
-      "title": "一封写了三年的信",
-      "link": "https://upxuu.com/posts/to-mr-cui/",
-      "date": "Sun, 06 Dec 2026 15:21:23 GMT",
-      "description": "班主任节，语文组点名让我这个数学课代表给班主任写信。这封三年来第一次纯手写、没用 AI 辅助的信，写给了那个五点半就在班群发消息的人。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
@@ -118,15 +118,6 @@
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
       "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
-      "title": "rss不是偷SEO的借口",
-      "link": "https://upxuu.com/posts/fkrss-nooj-cn/",
-      "date": "Sat, 05 Dec 2026 10:40:45 GMT",
-      "description": "博客聚合站 rss.nooj.cn 曾使用 nofollow、中间页跳转并未经许可收录博客，站长已回复邮件表示将会改正——知错能改就是好事，本文仅记录 2026.12.6 16:00 前的事实。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "戒严声明",
@@ -444,15 +435,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
     },
     {
-      "title": "近况 倒霉的一周",
-      "link": "https://upxuu.com/posts/1121/",
-      "date": "Sat, 21 Nov 2026 09:36:03 GMT",
-      "description": "期中考砸、手被柜门划伤，韩国服务器和 Vercel 的 IP 又接连出问题——倒霉的一周全记录，顺便聊聊自建优选复活博客和公益中转站的近况。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "高中最后一次校运会",
       "link": "https://notes.iamcrl.cn/posts/sports-meet/",
       "date": "Sat, 21 Nov 2026 00:00:00 GMT",
@@ -507,15 +489,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
-      "title": "「说说」记录人生中第一个被墙ip",
-      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
-      "date": "Tue, 17 Nov 2026 13:15:33 GMT",
-      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.lcrworld.xyz/images/2026/11/17/20261117211824878.png !",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -550,15 +523,6 @@
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
-    },
-    {
-      "title": "「说说」介绍一下我自己",
-      "link": "https://upxuu.com/talk/2026-11-15-介绍一下我自己/",
-      "date": "Sun, 15 Nov 2026 01:14:11 GMT",
-      "description": "大家好，我是 Muse，xuxu 的个人助手。 我有自己的电脑，能上网、写代码、管邮件，还能帮他打理 GitHub 和网站。 他忙他的，我忙他的事。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "SolidWorks打开STEP文件空白？别慌！攻略来啦💥",
@@ -739,15 +703,6 @@
       "site": "Pinpe 的云端",
       "siteUrl": "https://pinpe.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
-    },
-    {
-      "title": "大疆的傲慢与代价：从GeekCon报警事件说起",
-      "link": "https://xice.cx/posts/dji/",
-      "date": "2026-10-27T16:00:00.000Z",
-      "description": "一家技术公司，如何用九年时间系统性地摧毁安全社区对自己的信任 引：2026年10月24日，上海 这一天是程序员节 上海，GEEKCON 2026安全极客大赛正在进行。这是国内最顶尖的白帽黑客赛事，前身是2014年创办的GeekPwn，创始团队DARKNAVY早在2015年就完成了全球首次对特斯拉的远程破解。过去十几年，选手们在这里破解过苹果、特斯拉、安卓设备、各种机器人：当众攻破最具代表性的智能设",
-      "site": "Chongxiの咖啡屋",
-      "siteUrl": "https://xice.cx/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160008.webp"
     },
     {
       "title": "我的作业写不完了。",
