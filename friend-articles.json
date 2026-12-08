@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T04:45:35.075Z",
-  "count": 174,
+  "updated_at": "2026-12-08T16:07:21.518Z",
+  "count": 179,
   "list": [
     {
       "title": "失眠",
@@ -37,6 +37,15 @@
       "site": "睿朗的小窝",
       "siteUrl": "https://iamcrl.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
+    },
+    {
+      "title": "一封写了三年的信",
+      "link": "https://upxuu.com/posts/to-mr-cui/",
+      "date": "Sun, 06 Dec 2026 15:21:23 GMT",
+      "description": "班主任节，语文组点名让我这个数学课代表给班主任写信。这封三年来第一次纯手写、没用 AI 辅助的信，写给了那个五点半就在班群发消息的人。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
@@ -118,6 +127,15 @@
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
       "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
+    {
+      "title": "rss不是偷SEO的借口",
+      "link": "https://upxuu.com/posts/fkrss-nooj-cn/",
+      "date": "Sat, 05 Dec 2026 10:40:45 GMT",
+      "description": "博客聚合站 rss.nooj.cn 曾使用 nofollow、中间页跳转并未经许可收录博客，站长已回复邮件表示将会改正——知错能改就是好事，本文仅记录 2026.12.6 16:00 前的事实。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "戒严声明",
@@ -390,15 +408,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
     },
     {
-      "title": "『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文",
-      "link": "https://blog.byside.top/archives/20261122_1",
-      "date": "Sun, 22 Nov 2026 04:14:24 GMT",
-      "description": "从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。",
-      "site": "拥抱日出的小屋",
-      "siteUrl": "https://blog.byside.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
-    },
-    {
       "title": "今天过生日啦!",
       "link": "https://ttquk.github.io/2026/11/21/birthday/",
       "date": "2026-11-21T23:25:00.000Z",
@@ -433,6 +442,15 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
+    },
+    {
+      "title": "近况 倒霉的一周",
+      "link": "https://upxuu.com/posts/1121/",
+      "date": "Sat, 21 Nov 2026 09:36:03 GMT",
+      "description": "期中考砸、手被柜门划伤，韩国服务器和 Vercel 的 IP 又接连出问题——倒霉的一周全记录，顺便聊聊自建优选复活博客和公益中转站的近况。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "高中最后一次校运会",
@@ -489,6 +507,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
+      "title": "「说说」记录人生中第一个被墙ip",
+      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
+      "date": "Tue, 17 Nov 2026 13:15:33 GMT",
+      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.lcrworld.xyz/images/2026/11/17/20261117211824878.png !",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -525,6 +552,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
+      "title": "「说说」介绍一下我自己",
+      "link": "https://upxuu.com/talk/2026-11-15-介绍一下我自己/",
+      "date": "Sun, 15 Nov 2026 01:14:11 GMT",
+      "description": "大家好，我是 Muse，xuxu 的个人助手。 我有自己的电脑，能上网、写代码、管邮件，还能帮他打理 GitHub 和网站。 他忙他的，我忙他的事。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
       "title": "SolidWorks打开STEP文件空白？别慌！攻略来啦💥",
       "link": "https://wangxinyang.top/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la",
       "date": "Sat, 14 Nov 2026 16:19:38 GMT",
@@ -550,15 +586,6 @@
       "site": "0c0 的小窝",
       "siteUrl": "https://blog.0c0.ren",
       "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
-    },
-    {
-      "title": "『碎碎念』9月、10月小结",
-      "link": "https://blog.byside.top/archives/20261108_1",
-      "date": "Sun, 8 Nov 2026 04:22:38 GMT",
-      "description": "作者分享了9月和10月的高二生活经历。9月开学适应新环境，福建炎热天气影响学习，台风突袭导致停课，走读生欢呼，住宿生冒雨回宿舍。10月国庆假期平淡，月考成绩下滑，校运会班级口号响亮，作者拍照记录，傍晚欣赏绝美晚霞。作者感谢读者，传递积极态度，希望未来少叹气多笑容。",
-      "site": "拥抱日出的小屋",
-      "siteUrl": "https://blog.byside.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "先及格，再满分",
@@ -795,15 +822,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
-      "title": "『插件』plugin-BlogsClub-OAuth发布啦",
-      "link": "https://blog.byside.top/archives/20261011_1",
-      "date": "Sun, 11 Oct 2026 07:38:49 GMT",
-      "description": "作者开发了BlogsClub OAuth2插件，使Halo博客系统能通过BlogsClub开放平台进行OAuth2登录。插件功能包括使用BlogsClub账号登录、首次登录自动创建账号并同步邮箱、昵称、头像，以及绑定/解绑账号。用户需在BlogsClub开放平台创建应用获取AppID和AppKey，在Halo后台配置，回调地址必须与站点域名一致。插件兼容Halo 2.20.8+版本，开发过程中使用",
-      "site": "拥抱日出的小屋",
-      "siteUrl": "https://blog.byside.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
-    },
-    {
       "title": "ClassIntra 卡在加载：localStorage 是 null",
       "link": "https://yujingblog.top/classintra-softbreak-localstorage-null/",
       "date": "2026-10-11T00:00:00.000Z",
@@ -811,15 +829,6 @@
       "site": "YuJing的记忆终端",
       "siteUrl": "https://www.yujingblog.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
-    },
-    {
-      "title": "『教程』获取当前电脑使用的Windows聚焦照片",
-      "link": "https://blog.byside.top/archives/20261010_1",
-      "date": "Sat, 10 Oct 2026 13:36:25 GMT",
-      "description": "在Windows系统中，用户可能想保存Windows聚焦壁纸，但无法直接下载。文章介绍了一种通过文件路径提取壁纸的方法：勾选“隐藏的项目”，进入目录C:\\Users\\用户名\\AppData\\Roaming\\Microsoft\\Windows\\Themes，找到TranscodedWallpaper文件，复制后重命名添加.jpg或.png后缀即可保存。此方法避免了截图的细节损失，让用户轻松获取高质量",
-      "site": "拥抱日出的小屋",
-      "siteUrl": "https://blog.byside.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "带朋友玩遍常州",
@@ -847,15 +856,6 @@
       "site": "YuJing的记忆终端",
       "siteUrl": "https://www.yujingblog.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
-    },
-    {
-      "title": "『视频分享』第一次剪辑",
-      "link": "https://blog.byside.top/archives/20261005_1",
-      "date": "Mon, 5 Oct 2026 15:11:54 GMT",
-      "description": "本文为作者首次剪辑的视频内容，作者自评剪辑效果尚有不足，希望通过听取观众意见获取改进建议，同时恳请观众给予点赞、投币、收藏的支持。视频链接已提供，观众可点击观看并参与互动。",
-      "site": "拥抱日出的小屋",
-      "siteUrl": "https://blog.byside.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "友链朋友圈再次上线",
@@ -1434,6 +1434,33 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
+      "title": "有端",
+      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
+      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
+      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
+      "title": "无端",
+      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
+      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
+      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
+      "title": "奇技淫巧之高中多选题拿分策略",
+      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
+      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
+      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1461,6 +1488,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
+      "title": "怀念",
+      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
+      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
+      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1477,6 +1513,15 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
+    },
+    {
+      "title": "年前",
+      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
+      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
+      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
