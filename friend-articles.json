@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-09T14:20:46.000Z",
-  "count": 173,
+  "updated_at": "2026-12-10T05:10:24.001Z",
+  "count": 174,
   "list": [
+    {
+      "title": "鸽更声明：人被打包送去世赛集训了，先鸽半年为敬",
+      "link": "https://blog.mcxiaochen.top/posts/p84ffb11e/",
+      "date": "Wed, 09 Dec 2026 21:00:00 GMT",
+      "description": "喜提世界技能大赛【人工智能工程】赛项训练入场券，笔试第一顺利入围，下周起停课住校集训，本来就长草的博客这下终于能合法断更半年了。",
+      "site": "辰渊尘の博客",
+      "siteUrl": "https://blog.mcxiaochen.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
+    },
+    {
+      "title": "一个即插即用、便携的AI网关：NinoPort",
+      "link": "https://pinpe.top/posts/ninoport/",
+      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "description": "NinoClaw虽然支持调用API，但既不纯净也不灵活，于是就写了个子集：NinoPort。",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
+    },
     {
       "title": "失眠",
       "link": "https://xice.cx/posts/sleepless/",
@@ -964,15 +982,6 @@
       "site": "MingBlog",
       "siteUrl": "https://mingblog.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
-    },
-    {
-      "title": "去除无效Token！从日均5元降到2元的方法是？",
-      "link": "https://pinpe.top/posts/intelligent-reform/",
-      "date": "Sun, 27 Sep 2026 00:00:00 GMT",
-      "description": "自从Deepseek涨价后，必须要降本增效了。",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "博客主题开源了！",
