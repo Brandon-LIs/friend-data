@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-10T21:09:03.845Z",
-  "count": 173,
+  "updated_at": "2026-12-11T11:00:33.934Z",
+  "count": 174,
   "list": [
+    {
+      "title": "艾雪周刊 V.23—又一个净土-花墨",
+      "link": "https://daily.yybb.us/posts/weekly/23/",
+      "date": "Fri, 11 Dec 2026 18:20:09 +0800",
+      "description": "关于本刊 这是 艾雪期刊 的第 23 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
+      "site": "AIOVTUE-雪",
+      "siteUrl": "https://daily.yybb.us",
+      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "本站新增“想法”功能",
+      "link": "https://daily.yybb.us/posts/hugo-theme/aiovtue/think/",
+      "date": "Fri, 11 Dec 2026 16:12:45 +0800",
+      "description": "简介 雪在介绍 花墨 的时候，上上下下浏览了一遍，发现了很多有意思的设计，其中就包含本次借鉴的 想法 功能，在此感谢 再花 的创意，同时附上原文，大家可以看看 再花 设计这个功能的初衷 点我跳转花墨 至于雪嘛，只是单纯觉得好看，有新意，打算也复刻一份，但是苦于没有服务器，很多想法其实也没法直接用（再次心疼一波自己），目前基本已经完工，可以正常使用，简单介绍一下什么是“想法”，说白了就是给文本增加批",
+      "site": "AIOVTUE-雪",
+      "siteUrl": "https://daily.yybb.us",
+      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "【投稿】20261210有感",
+      "link": "https://notes.iamcrl.cn/posts/261210-winter-thoughts/",
+      "date": "Thu, 10 Dec 2026 22:15:00 GMT",
+      "description": "本文为朋友投稿。 投稿者：CANILLE 今年的冬天来得很晚，十二月初还在穿短袖……中旬终于降温了，哪怕只有一点点。寒意来临，让我不禁想起了2024年的冬天…… 那年我经历了从初中到高中的转变，来到了一个完全陌生的环境。我当时其实很害怕，怕我不适应高中的生活、身边的人，以及是否能交到朋友……这些都是未知的。嗯，硬要说和现在的共同点，就是睿朗了。我们整整做了三年同班同学，虽然我们的爱好不完全相同，但",
+      "site": "睿朗的小窝",
+      "siteUrl": "https://iamcrl.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
+    },
     {
       "title": "向rss.nooj.cn站长的正式道歉以及近期网站收到攻击的说明",
       "link": "https://upxuu.com/posts/20261210/",
@@ -507,15 +534,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08160007.webp"
     },
     {
-      "title": "互联聊天室更新",
-      "link": "https://daily.yybb.us/posts/memos/aiovtue-chat/",
-      "date": "Thu, 19 Nov 2026 13:11:23 +0800",
-      "description": "简介 话不多说，先看效果 内容 简而言之呢，就是重构了一下，基于 matrix-js-sdk ，效果嘛，就和element客户端类似，完全依靠本地浏览器，就不在需要workers和服务器了，压力会小很多，并且访问速度也大大加快，比较原来的页面只是嵌入了一个edgechat项目，完全部署于cloudflare，速度可以说是很慢了，甚至国内根本打不开，现在纯静态，直接丢在博客一起部署，访问速度和博客齐",
-      "site": "AIOVTUE-雪",
-      "siteUrl": "https://daily.yybb.us",
-      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
-    },
-    {
       "title": "从鸭子河到东湖",
       "link": "https://mingblog.site/posts/from-yazi-river-to-east-lake/",
       "date": "Thu, 19 Nov 2026 00:00:00 GMT",
@@ -595,15 +613,6 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
-      "title": "艾雪周刊 V.19—聊天室互通上线啦！",
-      "link": "https://daily.yybb.us/posts/weekly/19/",
-      "date": "Fri, 13 Nov 2026 21:30:00 +0800",
-      "description": "关于本刊 这是 艾雪期刊 的第 19 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
-      "site": "AIOVTUE-雪",
-      "siteUrl": "https://daily.yybb.us",
-      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
       "title": "在可怕的期中考后",
