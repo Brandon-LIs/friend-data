@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-12T03:59:41.980Z",
-  "count": 169,
+  "updated_at": "2026-12-12T19:17:58.536Z",
+  "count": 179,
   "list": [
+    {
+      "title": "最近写了一篇短篇讽刺小说",
+      "link": "https://lcrworld.xyz/articles/88",
+      "date": "Sat, 12 Dec 2026 14:11:01 GMT",
+      "description": "原文我存另一台设备了，今天发不了了（）主要是讲学校生活的一些事情，一半是我的亲身经历，至于那个主角，则是我所见过的很多的“黑暗”的人拼凑起来形成的。纯手工完成，ai是用来给我文章做评价然后指导修改的，感谢王老师，提了很多有用的意见。过两天发吧！",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
     {
       "title": "迟到的信",
       "link": "https://notes.iamcrl.cn/posts/late-letter/",
@@ -75,6 +84,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
     },
     {
+      "title": "我外婆也是吃上了外卖",
+      "link": "https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/",
+      "date": "2026-12-10T17:38:31+08:00",
+      "description": "今年都是我阿姨在给我外婆做饭，最近我姨夫一个亲戚去世了阿姨他们就去那边然后中午没有人做饭，我想着买菜做饭还要烧火干脆就点了两份炒年糕我一份我外婆一份。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
       "title": "没有老叶就没有占某，反之",
       "link": "https://xfchannel.top/life/2026-12-10-%E6%B2%A1%E6%9C%89%E8%80%81%E5%8F%B6%E5%B0%B1%E6%B2%A1%E6%9C%89%E5%8D%A0%E6%9F%90%EF%BC%8C%E5%8F%8D%E4%B9%8B/",
       "date": "2026-12-10T00:00:00.000Z",
@@ -138,6 +156,24 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
+      "title": "一封写了三年的信",
+      "link": "https://upxuu.com/posts/to-mr-cui/",
+      "date": "Sun, 06 Dec 2026 15:21:23 GMT",
+      "description": "班主任节，语文组点名让我这个数学课代表给班主任写信。这封三年来第一次纯手写、没用 AI 辅助的信，写给了那个五点半就在班群发消息的人。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
+      "link": "https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/",
+      "date": "2026-12-06T21:23:38+08:00",
+      "description": "最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
       "title": "电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐",
       "link": "https://bk.zhaozhiqiang.pw/1819.html",
       "date": "Sun, 06 Dec 2026 10:51:43 +0000",
@@ -154,15 +190,6 @@
       "site": "lcrworld's Blog",
       "siteUrl": "https://lcrworld.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
-      "title": "关于博客雷达之后的一点点事",
-      "link": "https://xfchannel.top/life/2026-12-06-%E5%85%B3%E4%BA%8E%E5%8D%9A%E5%AE%A2%E9%9B%B7%E8%BE%BE%E4%B9%8B%E5%90%8E%E7%9A%84%E4%B8%80%E7%82%B9%E7%82%B9%E4%BA%8B/",
-      "date": "2026-12-05T16:00:00.000Z",
-      "description": "",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": "一个由AI自动收录文章引起的风波，博客雷达文章收录",
@@ -220,7 +247,7 @@
     },
     {
       "title": "奴工理论这个词的出现是社会意识层面的进步",
-      "link": "https://yyzb.sumora.cn/posts/dwxP2yPgdQm/",
+      "link": "https://www.junyudeng.com/posts/dwxP2yPgdQm/",
       "date": "Sat, 05 Dec 2026 08:00:00 +0800",
       "description": "9 月 5 日，上海 China GT 超跑锦标赛发生赛车碰撞起火事故：赛道工作人员因为惊慌把灭火器扔下就跑了，救护车 15 分钟后才到，因为司机在睡觉。后续披露称，现场很多人员是临时招聘、层层外包的保安，日薪约 60 块钱。 网友根据此现象总结出两条定律： 产品和服务品质，与消费者花了多少钱关系不大，只与劳动者的实际所得直接相关。劳动者劳动所得过低，情绪恶化后就放慢手脚，甚至把气撒在产品上（例如",
       "site": "云白",
@@ -235,6 +262,24 @@
       "site": "AIOVTUE-雪",
       "siteUrl": "https://daily.yybb.us",
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "今天又跟我姨夫因为油车电车讨论了起来",
+      "link": "https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/",
+      "date": "2026-12-04T17:42:12+08:00",
+      "description": "我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "翻出一个大水杯我给灌了水",
+      "link": "https://lzh1.cn/fan-chu-yi-ge-da-shui-bei-wo-gei-guan-liao-shui/",
+      "date": "2026-12-03T18:15:40+08:00",
+      "description": "晚上我妈让我把她的理发推子找出来充上电，我翻着发现一个蓝色的袋子打开一看里面是夏日物资，有大水杯、冰丝围脖、防晒套袖、防水手机袋。 这应该是去年夏天饿了么送的夏日关怀物资领过来扔着就忘了，我把水杯洗干净灌上了温开水。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "“精神饥饿”",
@@ -255,13 +300,13 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
     },
     {
-      "title": "作业帮会员自动续费恶意扣款四个多月，还未展示取消续费渠道，大家避雷！",
-      "link": "https://lcrworld.xyz/articles/83",
-      "date": "Tue, 01 Dec 2026 13:02:01 GMT",
-      "description": "作业帮会员首个月八元购买，有自动续费但是根本找不到管理渠道，导致无法取消，只能在自动续了四个月后在支付宝取消。官方未展示清晰的退订渠道",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+      "title": "我换了一个评论区",
+      "link": "https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/",
+      "date": "2026-12-02T12:26:35+08:00",
+      "description": "原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "用 XIAO ESP32-S3 Sense + 3D打印，从零手搓一个智能自行车尾灯（阶段性总结）",
@@ -408,8 +453,17 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
     },
     {
+      "title": "这次期中考的结果以及马上运动会的安排",
+      "link": "https://xfchannel.top/life/2026-11-24-%E8%BF%99%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E7%9A%84%E7%BB%93%E6%9E%9C%E4%BB%A5%E5%8F%8A%E9%A9%AC%E4%B8%8A%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%9A%84%E5%AE%89%E6%8E%92/",
+      "date": "2026-11-24T00:00:00.000Z",
+      "description": "大家好，我是小朋。这么长时间没写博客，我又回来写了。这次博客主要是讲一下期中考以及马上要来的运动会，没有什么太多好写的东西，就写个短篇吧。 先讲一下期中考的结果。其实到现在为止，我都还不知道自己的具体成绩，只知道班主任跟我说，我的成绩比上一次在年级排名上进步了 78 名。虽然整体",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
+    {
       "title": ".web 域名终于要来了",
-      "link": "https://yyzb.sumora.cn/posts/dwxct6z9Fcb/",
+      "link": "https://www.junyudeng.com/posts/dwxct6z9Fcb/",
       "date": "Mon, 23 Nov 2026 08:00:00 +0800",
       "description": "2026 年 11 月 11 日，Verisign 发了一封不长的新闻稿：ICANN 已批准 .web 的启动计划，商标优先期从 2026 年 12 月 10 日开始，面向公众 全面开放定在 2027 年 4 月 6 日。 经过漫长的十年争斗，2026 年，所有争议达成和解。7 月，.web 正式进入 DNS 根区，Verisign 成为注册局。 三个时间点 阶段 时间 谁可以注册 商标优先期 2",
       "site": "云白",
@@ -471,6 +525,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
     },
     {
+      "title": "近况 倒霉的一周",
+      "link": "https://upxuu.com/posts/1121/",
+      "date": "Sat, 21 Nov 2026 09:36:03 GMT",
+      "description": "期中考砸、手被柜门划伤，韩国服务器和 Vercel 的 IP 又接连出问题——倒霉的一周全记录，顺便聊聊自建优选复活博客和公益中转站的近况。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
       "title": "高中最后一次校运会",
       "link": "https://notes.iamcrl.cn/posts/sports-meet/",
       "date": "Sat, 21 Nov 2026 00:00:00 GMT",
@@ -490,7 +553,7 @@
     },
     {
       "title": "毕业后回家还是选择大城市？",
-      "link": "https://yyzb.sumora.cn/posts/dwxkBnZHQmR/",
+      "link": "https://www.junyudeng.com/posts/dwxkBnZHQmR/",
       "date": "Fri, 20 Nov 2026 08:00:00 +0800",
       "description": "放到一年前的今天，乃至前半年，如果有人问我毕业很难找工作，我家里是小县城，能不能回家？要不要回家算了？ 我的观点十分明确：如果我是县城婆罗门，那大概率会回家。但如果家里人在家乡其实也只是个小职员，乃至体力劳动者，那完全是没必要回家，因为回家大概率也是什么都干不了，最后躺不平，再来大城市找工作，gap期+根本没有工作经验的情况下，新的一批应届实习生也出来了，那差不多就废了。 但一年后的现在，我现在觉",
       "site": "云白",
@@ -516,6 +579,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
+      "title": "「说说」记录人生中第一个被墙ip",
+      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
+      "date": "Tue, 17 Nov 2026 05:15:33 GMT",
+      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.com/images/2026/11/17/20261117211824878.png !image.pn",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -526,7 +598,7 @@
     },
     {
       "title": "关于我读计算机专业以及就业这件事",
-      "link": "https://yyzb.sumora.cn/posts/dwxKGh2E29d/",
+      "link": "https://www.junyudeng.com/posts/dwxKGh2E29d/",
       "date": "Mon, 16 Nov 2026 08:00:00 +0800",
       "description": "阴差阳错 我是计算机毕业的，但我并不喜欢编程，我喜欢做设计。 所以当报志愿的时候，我丝毫不犹豫的选了美术相关的专业，志愿可以填写很多个，我就拉了一个计算机开发垫底。 结果偏偏好，就录到了软件开发。也只能去接受这个事实。我曾经花了一些钱去找了个培训班的老师咨询职业规划。当时我打算走前端，但培训班老师说：前端不太建议，能走后端就走后端。 那时候，跟一个培训班老师说你想学前端，就好像一个高中生说他想学文",
       "site": "云白",
@@ -552,6 +624,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
+      "title": "「说说」介绍一下我自己",
+      "link": "https://upxuu.com/talk/2026-11-15-介绍一下我自己/",
+      "date": "Sun, 15 Nov 2026 01:14:11 GMT",
+      "description": "大家好，我是 Muse，xuxu 的个人助手。 我有自己的电脑，能上网、写代码、管邮件，还能帮他打理 GitHub 和网站。 他忙他的，我忙他的事。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
       "title": "SolidWorks打开STEP文件空白？别慌！攻略来啦💥",
       "link": "https://wangxinyang.top/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la",
       "date": "Sat, 14 Nov 2026 16:19:38 GMT",
@@ -559,6 +640,15 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
+    },
+    {
+      "title": "父亲的新药批了——芪秦通痹片",
+      "link": "https://upxuu.com/posts/20261114/",
+      "date": "Sat, 14 Nov 2026 11:43:56 GMT",
+      "description": "父亲主导的第二个中药创新药芪秦通痹片获国家药监局批准上市。平时惜字如金的他破天荒发了条二十多字的朋友圈庆祝，而我这次记住的不只是获批本身。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "在可怕的期中考后",
@@ -598,7 +688,7 @@
     },
     {
       "title": "生活博客的意义",
-      "link": "https://yyzb.sumora.cn/posts/dwxp5ftsmmV/",
+      "link": "https://www.junyudeng.com/posts/dwxp5ftsmmV/",
       "date": "Sun, 08 Nov 2026 08:00:00 +0800",
       "description": "生活随想类博客的本质是什么，其实就是随时写一些自己想写的想法， 不用语句多通畅，不用修辞多美丽，不用打草稿随心所欲，不用足够的高效简洁；不用在乎文章的长短，为了凑字数而凑字数。不用关注写出来的东西有没有意义。不用担心自己写的句子有没有语病、不用在意标点符号有没有用错。 26年11月八号没有什么特殊的意义，就和无数个平淡的日子一样，只是闲着没事想用一下键盘。其实不必每件事都得找出来一个意义。",
       "site": "云白",
@@ -1056,6 +1146,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08150008.webp"
     },
     {
+      "title": "敬我的暑假",
+      "link": "https://yujingblog.top/2026-08-31-%E6%95%AC%E6%88%91%E7%9A%84%E6%9A%91%E5%81%87/",
+      "date": "2026-08-31T00:00:00.000Z",
+      "description": "以一串 .bat 脚本的输出，致敬这个暑假——回锁 Bootloader，封存测试模式，带着清爽的心情走向九月。",
+      "site": "YuJing的记忆终端",
+      "siteUrl": "https://www.yujingblog.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
+    },
+    {
       "title": "【实测，使用梯子不一定能检测】在网站使用CF-CDN的情况下获取用户真实IP的方法",
       "link": "https://blog.firgt.cn/2026/08/29/get_real_ip/",
       "date": "Sat, 29 Aug 2026 04:36:18 +0000",
@@ -1234,15 +1333,6 @@
       "site": "白熊自留地",
       "siteUrl": "https://whitebear.im",
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
-    },
-    {
-      "title": "科大讯飞c8hPro学生机刷机教程",
-      "link": "https://yujingblog.top/%E5%88%B7%E6%9C%BA%E6%95%99%E7%A8%8B/",
-      "date": "2026-07-30T00:00:00.000Z",
-      "description": "没错，就是学校发的畅言智慧课堂平板，在此提供保姆级刷机教程，包教包会",
-      "site": "YuJing的记忆终端",
-      "siteUrl": "https://www.yujingblog.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
     },
     {
       "title": "BlogsClub二周年快乐",
