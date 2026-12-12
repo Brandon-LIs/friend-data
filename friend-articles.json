@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-11T11:00:33.934Z",
-  "count": 174,
+  "updated_at": "2026-12-12T03:59:41.980Z",
+  "count": 169,
   "list": [
+    {
+      "title": "迟到的信",
+      "link": "https://notes.iamcrl.cn/posts/late-letter/",
+      "date": "Fri, 11 Dec 2026 21:30:00 GMT",
+      "description": "星光迟到了好多年，可它最终还是到了。",
+      "site": "睿朗的小窝",
+      "siteUrl": "https://iamcrl.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
+    },
+    {
+      "title": "智能自行车尾灯 1.0 版本：从打印避坑到整机组装",
+      "link": "https://wangxinyang.top/archives/zhi-neng-zi-xing-che-wei-deng-1.0ban-ben",
+      "date": "Fri, 11 Dec 2026 16:14:02 GMT",
+      "description": "前言 前段时间正在做一个智能自行车尾灯项目，刚好学院又在开展科研启航这个课程，刚好我就把这个项目提上日程，经过这几天的努力，智能自行车尾灯1.0版本横空出世。 https://www.wangxinyang.top/archives/zhi-neng-zi-xing-che-wei-den",
+      "site": "wangxinyang",
+      "siteUrl": "https://wangxinyang.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
+    },
+    {
+      "title": "学校耍起不完全指北",
+      "link": "https://blog.0c0.ren/archives/34/",
+      "date": "Fri, 11 Dec 2026 12:50:00 +0000",
+      "description": "呜虽然高中可是人生非常关键的时期，人生有哪个时期是不关键的吗但是太累了可是会直接似的。😈中国小伙从高处坠落能量巨大所以耍起才是人生的动力（确信为什么主播感觉自己现在的生活已经基本偏离了一个正常学...",
+      "site": "0c0 的小窝",
+      "siteUrl": "https://blog.0c0.ren",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
+    },
+    {
+      "title": "Proxmark3 全平台接入：三篇的阅读顺序",
+      "link": "https://bk.zhaozhiqiang.pw/1827.html",
+      "date": "Fri, 11 Dec 2026 11:30:18 +0000",
+      "description": "刚拿到 Proxmark3，插上除了灯亮什么都不会发生？这个系列三篇分别解决板子固件、手机端驱动、电脑端客户端三个关卡。这篇是目录，按现象对照表直接跳到你现在卡住的那一步。 Proxmark3 全平台接入：三篇的阅读顺序 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
     {
       "title": "艾雪周刊 V.23—又一个净土-花墨",
       "link": "https://daily.yybb.us/posts/weekly/23/",
@@ -30,15 +66,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
-      "title": "向rss.nooj.cn站长的正式道歉以及近期网站收到攻击的说明",
-      "link": "https://upxuu.com/posts/20261210/",
-      "date": "Thu, 10 Dec 2026 13:19:00 GMT",
-      "description": "01致歉 首先，我要向我近期的一系列错误行为，和处理问题的延迟问题郑重道歉。这件事的根因在我近几天的",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "黑马？漏网之鱼？",
       "link": "https://hehuang.site/p/darkhorse-or-escapee/",
       "date": "Thu, 10 Dec 2026 19:38:00 +0800",
@@ -46,15 +73,6 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
-    },
-    {
-      "title": "我外婆也是吃上了外卖",
-      "link": "https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/",
-      "date": "2026-12-10T17:38:31+08:00",
-      "description": "今年都是我阿姨在给我外婆做饭，最近我姨夫一个亲戚去世了阿姨他们就去那边然后中午没有人做饭，我想着买菜做饭还要烧火干脆就点了两份炒年糕我一份我外婆一份。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "没有老叶就没有占某，反之",
@@ -118,24 +136,6 @@
       "site": "睿朗的小窝",
       "siteUrl": "https://iamcrl.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
-    },
-    {
-      "title": "一封写了三年的信",
-      "link": "https://upxuu.com/posts/to-mr-cui/",
-      "date": "Sun, 06 Dec 2026 15:21:23 GMT",
-      "description": "班主任节，语文组点名让我这个数学课代表给班主任写信。这封三年来第一次纯手写、没用 AI 辅助的信，写给了那个五点半就在班群发消息的人。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
-      "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
-      "link": "https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/",
-      "date": "2026-12-06T21:23:38+08:00",
-      "description": "最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐",
@@ -237,24 +237,6 @@
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
-      "title": "今天又跟我姨夫因为油车电车讨论了起来",
-      "link": "https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/",
-      "date": "2026-12-04T17:42:12+08:00",
-      "description": "我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
-      "title": "翻出一个大水杯我给灌了水",
-      "link": "https://lzh1.cn/fan-chu-yi-ge-da-shui-bei-wo-gei-guan-liao-shui/",
-      "date": "2026-12-03T18:15:40+08:00",
-      "description": "晚上我妈让我把她的理发推子找出来充上电，我翻着发现一个蓝色的袋子打开一看里面是夏日物资，有大水杯、冰丝围脖、防晒套袖、防水手机袋。 这应该是去年夏天饿了么送的夏日关怀物资领过来扔着就忘了，我把水杯洗干净灌上了温开水。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "“精神饥饿”",
       "link": "https://lcrworld.xyz/articles/85",
       "date": "Wed, 02 Dec 2026 21:28:57 GMT",
@@ -271,15 +253,6 @@
       "site": "lcrworld's Blog",
       "siteUrl": "https://lcrworld.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
-      "title": "我换了一个评论区",
-      "link": "https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/",
-      "date": "2026-12-02T12:26:35+08:00",
-      "description": "原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "作业帮会员自动续费恶意扣款四个多月，还未展示取消续费渠道，大家避雷！",
@@ -426,15 +399,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120009.webp"
     },
     {
-      "title": "刷 Kali NetHunter 之前：先判断你的手机能不能刷、该刷哪一套",
-      "link": "https://bk.zhaozhiqiang.pw/1798.html",
-      "date": "Wed, 25 Nov 2026 12:50:17 +0000",
-      "description": "动手刷机前先花十分钟判断：处理器平台有没有对应内核镜像、A/B 分区怎么查、BL 能否解锁，以及 NetHunter 完整版、Lite、Rootless 和 KaliDroid 到底该选哪个。 刷 Kali NetHunter 之前：先判断你的手机能不能刷、该刷哪一套 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
       "title": "一程比赛，一路风景 | ​横店之行，圆满结束",
       "link": "https://wangxinyang.top/archives/yi-cheng-bi-sai-yi-lu-feng-jing-heng-dian-zhi-xing-yuan-man-jie-shu",
       "date": "Tue, 24 Nov 2026 16:25:00 GMT",
@@ -460,6 +424,15 @@
       "site": "辰渊尘の博客",
       "siteUrl": "https://blog.mcxiaochen.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
+    },
+    {
+      "title": "『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文",
+      "link": "https://blog.ybrc.top/archives/20261122_1",
+      "date": "Sun, 22 Nov 2026 04:14:24 GMT",
+      "description": "从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。",
+      "site": "拥抱日出的小屋",
+      "siteUrl": "https://blog.byside.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "今天过生日啦!",
@@ -496,15 +469,6 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
-    },
-    {
-      "title": "近况 倒霉的一周",
-      "link": "https://upxuu.com/posts/1121/",
-      "date": "Sat, 21 Nov 2026 09:36:03 GMT",
-      "description": "期中考砸、手被柜门划伤，韩国服务器和 Vercel 的 IP 又接连出问题——倒霉的一周全记录，顺便聊聊自建优选复活博客和公益中转站的近况。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "高中最后一次校运会",
@@ -552,15 +516,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
-      "title": "「说说」记录人生中第一个被墙ip",
-      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
-      "date": "Tue, 17 Nov 2026 05:15:33 GMT",
-      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.lcrworld.xyz/images/2026/11/17/20261117211824878.png !",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "iPhone很实用的cardDAV技巧",
       "link": "https://xice.cx/posts/cardav/",
       "date": "2026-11-16T16:00:00.000Z",
@@ -597,15 +552,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
-      "title": "「说说」介绍一下我自己",
-      "link": "https://upxuu.com/talk/2026-11-15-介绍一下我自己/",
-      "date": "Sun, 15 Nov 2026 01:14:11 GMT",
-      "description": "大家好，我是 Muse，xuxu 的个人助手。 我有自己的电脑，能上网、写代码、管邮件，还能帮他打理 GitHub 和网站。 他忙他的，我忙他的事。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "SolidWorks打开STEP文件空白？别慌！攻略来啦💥",
       "link": "https://wangxinyang.top/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la",
       "date": "Sat, 14 Nov 2026 16:19:38 GMT",
@@ -622,6 +568,15 @@
       "site": "0c0 的小窝",
       "siteUrl": "https://blog.0c0.ren",
       "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
+    },
+    {
+      "title": "『碎碎念』9月、10月小结",
+      "link": "https://blog.ybrc.top/archives/20261108_1",
+      "date": "Sun, 8 Nov 2026 04:22:38 GMT",
+      "description": "作者分享了9月和10月的高二生活经历。9月开学适应新环境，福建炎热天气影响学习，台风突袭导致停课，走读生欢呼，住宿生冒雨回宿舍。10月国庆假期平淡，月考成绩下滑，校运会班级口号响亮，作者拍照记录，傍晚欣赏绝美晚霞。作者感谢读者，传递积极态度，希望未来少叹气多笑容。",
+      "site": "拥抱日出的小屋",
+      "siteUrl": "https://blog.byside.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "先及格，再满分",
@@ -696,15 +651,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100002.webp"
     },
     {
-      "title": "在vs code内使用 Platform IO插件来对Seeed Studio XIAO ESP32-S3 Sense进行开发",
-      "link": "https://wangxinyang.top/archives/shi-yong-vs-code-dui-seeed-studio-xiao-esp32-s3-sensejin-xing-kai-fa",
-      "date": "Thu, 5 Nov 2026 16:19:34 GMT",
-      "description": "这两天，在上课的时候，听到老师推荐的板子，顿时来了兴趣，这个板子就是Seeed Studio XIAO ESP32-S3 Sense，他的体积非常小巧，重点是这个板子虽然小，五脏俱全，拇指大的板子上竟然还集成了摄像头模块，这个板子应该能拿来做许多非常有意思的小项目，虽然板子有些小贵，但还是咬咬牙，买",
-      "site": "wangxinyang",
-      "siteUrl": "https://wangxinyang.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
       "title": "嗯，对，14天后期中考，我应该得要好好学习了吧（）",
       "link": "https://blog.8765777.xyz/talks/talk_3t6kxdwnogxz/",
       "date": "Wed, 04 Nov 2026 11:49:00 GMT",
@@ -721,15 +667,6 @@
       "site": "Chongxiの咖啡屋",
       "siteUrl": "https://xice.cx/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160008.webp"
-    },
-    {
-      "title": "川西暑漫记 | D5 稻城‑理塘‑塔公草原‑八美，超长车程奔波日，邂逅草原晚霞与治愈彩虹",
-      "link": "https://note.redcha.cn/archives/chuan-xi-shu-man-ji-d5-dao-cheng-li-tang-ta-gong-cao-yuan-ba-mei-chao-chang-che-cheng-ben-bo-ri-xie-hou-cao-yuan-wan-xia-yu-zhi-yu-cai-hong",
-      "date": "Sun, 1 Nov 2026 01:18:50 GMT",
-      "description": "川西七日环线第五天，亚丁高强度徒步后迎来全程最漫长赶路日：近400公里，清晨6点前出发，沿G227北上；9点47分抵理塘因临时换司机耽搁约1.5小时。午后经G318天路十八弯，午餐川菜，途中遗失眼镜。18点40分抵塔公草原，见雅拉雪山、草原暮色并偶遇彩虹；原定墨石公园深度游因延误取消，改在小墨石夜间打卡。20点多入住八美镇评分4.7的酒店，吃火锅休整。作者感慨最美风景在路上，次日6点多将继续赴四姑",
-      "site": "彬红茶日记",
-      "siteUrl": "https://note.redcha.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
       "title": "青春猪头少年不会梦见有冰箱的宿舍",
@@ -771,7 +708,7 @@
       "title": "我的作业写不完了。",
       "link": "https://blog.0c0.ren/archives/29/",
       "date": "Sat, 24 Oct 2026 05:37:00 +0000",
-      "description": "其实从来没有真正完成过周末作业的说，每次都是在周日的晚自习随意地乱补，老师再问就是放在家里忘带了 😈周末为什么要有作业啊，周末不是用来放松的吗。 😭周日结束了，美好的周末也似了。为什么在那一天要...",
+      "description": "其实从来没有真正完成过周末作业的说，每次都是在周日的晚自习随意地乱补，老师再问就是放在家里忘带了 😈周末为什么要有作业啊，周末不是用来放松的吗。😭周日结束了，美好的周末也似了。为什么在那一天要让...",
       "site": "0c0 的小窝",
       "siteUrl": "https://blog.0c0.ren",
       "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
@@ -840,15 +777,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
-      "title": "考完月考就去天台玩吧",
-      "link": "https://blog.0c0.ren/archives/28/",
-      "date": "Fri, 16 Oct 2026 15:45:00 +0000",
-      "description": "月考是为了让主播紧张一周，再伤心一周吗。太邪恶了数学成绩太艺术了，数学考试的本质就是抽奖吗。不知道考试的时候自己的智商会降低到什么程度，会在什么神秘题目上似掉，上学好降智啊。不过考完了确实爽爽的...",
-      "site": "0c0 的小窝",
-      "siteUrl": "https://blog.0c0.ren",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
-    },
-    {
       "title": "最近睡眠质量极差",
       "link": "https://whitebear.im/archives/29/",
       "date": "Fri, 16 Oct 2026 15:45:00 +0000",
@@ -858,6 +786,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
+      "title": "『插件』plugin-BlogsClub-OAuth发布啦",
+      "link": "https://blog.ybrc.top/archives/20261011_1",
+      "date": "Sun, 11 Oct 2026 07:38:49 GMT",
+      "description": "作者开发了BlogsClub OAuth2插件，使Halo博客系统能通过BlogsClub开放平台进行OAuth2登录。插件功能包括使用BlogsClub账号登录、首次登录自动创建账号并同步邮箱、昵称、头像，以及绑定/解绑账号。用户需在BlogsClub开放平台创建应用获取AppID和AppKey，在Halo后台配置，回调地址必须与站点域名一致。插件兼容Halo 2.20.8+版本，开发过程中使用",
+      "site": "拥抱日出的小屋",
+      "siteUrl": "https://blog.byside.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
+    },
+    {
       "title": "ClassIntra 卡在加载：localStorage 是 null",
       "link": "https://yujingblog.top/classintra-softbreak-localstorage-null/",
       "date": "2026-10-11T00:00:00.000Z",
@@ -865,6 +802,15 @@
       "site": "YuJing的记忆终端",
       "siteUrl": "https://www.yujingblog.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
+    },
+    {
+      "title": "『教程』获取当前电脑使用的Windows聚焦照片",
+      "link": "https://blog.ybrc.top/archives/20261010_1",
+      "date": "Sat, 10 Oct 2026 13:36:25 GMT",
+      "description": "在Windows系统中，用户可能想保存Windows聚焦壁纸，但无法直接下载。文章介绍了一种通过文件路径提取壁纸的方法：勾选“隐藏的项目”，进入目录C:\\Users\\用户名\\AppData\\Roaming\\Microsoft\\Windows\\Themes，找到TranscodedWallpaper文件，复制后重命名添加.jpg或.png后缀即可保存。此方法避免了截图的细节损失，让用户轻松获取高质量",
+      "site": "拥抱日出的小屋",
+      "siteUrl": "https://blog.byside.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
     },
     {
       "title": "带朋友玩遍常州",
@@ -894,6 +840,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
     },
     {
+      "title": "『视频分享』第一次剪辑",
+      "link": "https://blog.ybrc.top/archives/20261005_1",
+      "date": "Mon, 5 Oct 2026 15:11:54 GMT",
+      "description": "本文为作者首次剪辑的视频内容，作者自评剪辑效果尚有不足，希望通过听取观众意见获取改进建议，同时恳请观众给予点赞、投币、收藏的支持。视频链接已提供，观众可点击观看并参与互动。",
+      "site": "拥抱日出的小屋",
+      "siteUrl": "https://blog.byside.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
+    },
+    {
       "title": "友链朋友圈再次上线",
       "link": "https://hehuang.site/p/friend-circle/",
       "date": "Mon, 05 Oct 2026 09:43:00 +0800",
@@ -910,15 +865,6 @@
       "site": "Cheyminの小窝",
       "siteUrl": "https://blog.cheymin.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060002.webp"
-    },
-    {
-      "title": "【日记】有线也得用蓝牙",
-      "link": "https://notes.iamcrl.cn/posts/wait-wired-is-also-bluetooth/",
-      "date": "Fri, 02 Oct 2026 00:00:00 GMT",
-      "description": "因为我天生就是个很容易晕车的人，初一的时候坐公交晕车吐了一身。后来了解到戴耳机听歌可以缓解晕车，试了之后发现确实是有一定效果的。于是耳机就成了我坐公交坐大巴的必需品。 高二开始，学校允许学生入校时上交手机但不允许上交蓝牙耳机，甚至还在校门口装了X光安检机…身边有很多同学试图把耳机放在书包里拿书堆着蒙混过关，最终都被查到了。 而我无意中发现，液体可以削弱安检机射出的X光线，从而让电脑无法自动将耳机框",
-      "site": "睿朗的小窝",
-      "siteUrl": "https://iamcrl.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
       "title": "万能青年旅店 一专二专分享",
@@ -1054,6 +1000,15 @@
       "site": "小改学习志",
       "siteUrl": "https://www.haoyu233.com",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140007.webp"
+    },
+    {
+      "title": "九月中记 | 高一的半个月",
+      "link": "https://note.redcha.cn/archives/jiu-yue-zhong-ji-gao-yi-de-ban-ge-yue",
+      "date": "Sat, 19 Sep 2026 04:23:13 GMT",
+      "description": "高一新生开学三周，数学难度提升，学校饭菜偏淡，身为重口的广东学生打算带辣酱。这届高一录取分创历史新高，学校抽调高三教师任教，实行3+1+2选科模式，语数外为必修，其余科目按排名赋分，需通过合格考拿毕业证。学校强制修社团学分，因社团少且系统卡顿，宿舍选了生物社团；校园大、老师友好，无小卖部，需周末进零食。国庆中秋若请3天假可获13天假，但高中大概率不安排，本周仅放1天补国庆。",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
       "title": "周记：开学第一、二周",
