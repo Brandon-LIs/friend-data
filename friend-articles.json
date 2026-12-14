@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-13T23:58:57.269Z",
-  "count": 174,
+  "updated_at": "2026-12-14T12:08:45.686Z",
+  "count": 179,
   "list": [
+    {
+      "title": "江苏联院五年制高职：多缴的学费，多读的两年中职",
+      "link": "https://pinpe.top/posts/dilemma-of-five-year/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "description": "贯通培养为何变成贯通管理",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
+    },
     {
       "title": "睿朗的小窝App正式发布！",
       "link": "https://notes.iamcrl.cn/posts/app-release/",
@@ -28,6 +37,15 @@
       "site": "UpXuu's blog",
       "siteUrl": "https://upxuu.com",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "想成为人类",
+      "link": "https://pinpe.top/posts/to-human/",
+      "date": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "description": "为凑足班级人数被分配到乡村高中的新机器人春日乃，在校园孤立与暴力中，执拗地追寻着通过感受疼痛来“成为人类”的梦想。",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "最近写了一篇短篇讽刺小说",
@@ -136,6 +154,15 @@
       "site": "辰渊尘の博客",
       "siteUrl": "https://blog.mcxiaochen.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
+    },
+    {
+      "title": "一个即插即用、便携的AI网关：NinoPort",
+      "link": "https://pinpe.top/posts/ninoport/",
+      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "description": "NinoClaw虽然支持调用API，但既不纯净也不灵活，于是就写了个子集：NinoPort。",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "失眠",
@@ -361,6 +388,15 @@
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
+    },
+    {
+      "title": "参加Grok Bot Hefei Meetup",
+      "link": "https://pinpe.top/posts/grok-bot-hefei-meetup/",
+      "date": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "description": "那是一个课间，我的同学向我介绍了这个活动，我一看去了似乎也没啥坏处，就答应了下来。",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "26年11月记",
@@ -667,6 +703,15 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
+    },
+    {
+      "title": "仅使用jQuery编写前端页面",
+      "link": "https://pinpe.top/posts/jq-page/",
+      "date": "Sun, 08 Nov 2026 00:00:00 GMT",
+      "description": "挑战仅使用jQuery编写整个前端页面",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "生活博客的意义",
@@ -1292,7 +1337,7 @@
     {
       "title": "BlogsClub二周年快乐",
       "link": "https://blog.elysium-stack.cn/posts/bc-2nd-anniversary/",
-      "date": "2026-07-22T15:37:00.000Z",
+      "date": "Wed, 22 Jul 2026 15:37:00 GMT",
       "description": "BlogsClub二周年快乐，迟来的庆贺文与纪念品返图！",
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
@@ -1445,7 +1490,7 @@
     {
       "title": "明日方舟终末地工具站汇总",
       "link": "https://blog.elysium-stack.cn/posts/arknights-endfield-tools/",
-      "date": "2026-01-22T11:19:00.000Z",
+      "date": "Thu, 22 Jan 2026 11:19:00 GMT",
       "description": "汇总明日方舟终末地相关工具网站，涵盖协议终端、基质规划器、量化计算器、排轴终端、互动地图、剧情检索、一图流、拼图解密、Wiki及MAA小助手等实用资源",
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
@@ -1481,7 +1526,7 @@
     {
       "title": "告别2025 迎接2026",
       "link": "https://blog.elysium-stack.cn/posts/happy-new-year-2026/",
-      "date": "2025-12-29T17:19:00.000Z",
+      "date": "Mon, 29 Dec 2025 17:19:00 GMT",
       "description": "2025年终总结，回顾博客建设、情感生活、明日方舟、旅行与演唱会等",
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
@@ -1499,7 +1544,7 @@
     {
       "title": "2025.12.2 祝我生日快乐",
       "link": "https://blog.elysium-stack.cn/posts/birthday-20251202/",
-      "date": "2025-12-02T12:02:00.000Z",
+      "date": "Tue, 02 Dec 2025 12:02:00 GMT",
       "description": "生日感悟——学会与自己和解、学会珍惜、学会告别",
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
@@ -1517,7 +1562,7 @@
     {
       "title": "Elysium-Meting-Api公益服务",
       "link": "https://blog.elysium-stack.cn/posts/elysium-meting-api/",
-      "date": "2025-10-11T18:15:00.000Z",
+      "date": "Sat, 11 Oct 2025 18:15:00 GMT",
       "description": "基于Meting-API自建的公开音乐API服务，支持网易云、QQ音乐等多平台搜索与播放链接获取",
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
