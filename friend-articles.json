@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-14T12:08:45.686Z",
+  "updated_at": "2026-12-15T10:13:57.552Z",
   "count": 179,
   "list": [
+    {
+      "title": "给我爷爷老房子送灭火器进门我愣了",
+      "link": "https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/",
+      "date": "2026-12-15T17:38:23+08:00",
+      "description": "我爷爷的老房子一直租给一个外地人，最近派出所上面检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "文章小组件语法示例合集",
+      "link": "https://daily.yybb.us/posts/memos/post-example/",
+      "date": "Tue, 15 Dec 2026 17:23:12 +0800",
+      "description": "简介 [LX:think][不行，不写个简介难受][感觉自己的文章格式都固定了]，雪最近在增加文章的小组件ui，通过特殊语法书写在文章里，方便随意调用，但是语法过多的话，雪记不住，所以丢在这里，万一哪一天想不起来可以瞅瞅，其实还有一个问题，就是组件太多的话，雪会忘记都有哪些组件，然后就没有然后了，忘记了就彻底不记得了，那就很坏了，大家可以提前瞅一眼，未来应该会陆陆续续增加一些，ui也不一定是最终u",
+      "site": "AIOVTUE-雪",
+      "siteUrl": "https://daily.yybb.us",
+      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "紧急！waline被披露致命漏洞，可无密钥直接提权（CVE-2026-139984）",
+      "link": "https://upxuu.com/posts/waline-cve-2026-139984/",
+      "date": "Mon, 14 Dec 2026 13:09:00 GMT",
+      "description": "Waline 1.43.6 及以下版本存在 OAuth 回调致命漏洞 CVE-2026-139984，未认证一个请求即可拿到管理员权限。我的站 12 月 9 日晚已被打穿、评论全删。还没升级的站长立刻升级并轮换密钥。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么",
+      "link": "https://bk.zhaozhiqiang.pw/1832.html",
+      "date": "Mon, 14 Dec 2026 12:29:20 +0000",
+      "description": "手机插进电脑，设备管理器里多出一个 HID Keyboard Device，没有驱动安装、没有 UAC 弹窗。这篇不教用法，只讲清手机侧做了什么、电脑侧为何免驱、以及它为什么算不上漏洞。 一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
     {
       "title": "江苏联院五年制高职：多缴的学费，多读的两年中职",
       "link": "https://pinpe.top/posts/dilemma-of-five-year/",
@@ -10,6 +46,15 @@
       "site": "Pinpe 的云端",
       "siteUrl": "https://pinpe.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
+    },
+    {
+      "title": "最近的天好冷",
+      "link": "https://xfchannel.top/life/2026-12-14-%E6%9C%80%E8%BF%91%E7%9A%84%E5%A4%A9%E5%A5%BD%E5%86%B7/",
+      "date": "2026-12-13T16:00:00.000Z",
+      "description": "主要是没时间了，这期播客我就写简短一点吧。 最近天气真的太他妈冷了！前几天我只用穿一件衣服就可以出门了（不能说短袖），现在呢，我是上面要穿两件，下面要穿两件，而且必须是带绒的，不然根本不可能。今天一整个早上，我的脚基本上都是冻僵、没有知觉的状态，尤其是脚尖那一块。 哎呦我去，真冷",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": "睿朗的小窝App正式发布！",
@@ -345,15 +390,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
     },
     {
-      "title": "我换了一个评论区",
-      "link": "https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/",
-      "date": "2026-12-02T12:26:35+08:00",
-      "description": "原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "用 XIAO ESP32-S3 Sense + 3D打印，从零手搓一个智能自行车尾灯（阶段性总结）",
       "link": "https://wangxinyang.top/archives/zhi-neng-zi-xing-che-wei-deng-xiang-mu-jin-zhan",
       "date": "Tue, 1 Dec 2026 05:30:07 GMT",
@@ -471,15 +507,6 @@
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
-      "title": "Kali NetHunter 2026.3 更新梳理：手表支持、WearHunter 远程控制、NFC 套件与 KernelSU",
-      "link": "https://bk.zhaozhiqiang.pw/1806.html",
-      "date": "Thu, 26 Nov 2026 12:50:36 +0000",
-      "description": "Kali 2026.3 的 NetHunter 改动集中：TicWatch Pro 3 支持无线测绘、WearHunter 手机远程控制手表、Chroot 内直连 NFC、新增 KernelSU 支持，另有 9 款机型内核与 6 个新工具。 Kali NetHunter 2026.3 更新梳理：手表支持、WearHunter 远程控制、NFC 套件与 KernelSU 最先出现在 星宇安全实验室 ",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
       "title": "基于SolidworksMCP实现Solidworks AI工作流",
       "link": "https://loneapex.cn/archives/6079",
       "date": "Wed, 25 Nov 2026 16:24:17 +0000",
@@ -496,15 +523,6 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
-      "title": "这次期中考的结果以及马上运动会的安排",
-      "link": "https://xfchannel.top/life/2026-11-24-%E8%BF%99%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E7%9A%84%E7%BB%93%E6%9E%9C%E4%BB%A5%E5%8F%8A%E9%A9%AC%E4%B8%8A%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%9A%84%E5%AE%89%E6%8E%92/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "description": "大家好，我是小朋。这么长时间没写博客，我又回来写了。这次博客主要是讲一下期中考以及马上要来的运动会，没有什么太多好写的东西，就写个短篇吧。 先讲一下期中考的结果。其实到现在为止，我都还不知道自己的具体成绩，只知道班主任跟我说，我的成绩比上一次在年级排名上进步了 78 名。虽然整体",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": ".web 域名终于要来了",
@@ -588,15 +606,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
-      "title": "艾雪周刊 V.20—Kiomet，消磨时间的小游戏",
-      "link": "https://daily.yybb.us/posts/weekly/20/",
-      "date": "Fri, 20 Nov 2026 19:50:48 +0800",
-      "description": "关于本刊 这是 艾雪期刊 的第 20 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
-      "site": "AIOVTUE-雪",
-      "siteUrl": "https://daily.yybb.us",
-      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
-    },
-    {
       "title": "毕业后回家还是选择大城市？",
       "link": "https://www.junyudeng.com/posts/dwxkBnZHQmR/",
       "date": "Fri, 20 Nov 2026 08:00:00 +0800",
@@ -622,15 +631,6 @@
       "site": "𝟞𝟙𝟡'𝕤 𝔹𝕃𝕆𝔾",
       "siteUrl": "https://66619.eu.org",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
-    },
-    {
-      "title": "「说说」记录人生中第一个被墙ip",
-      "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
-      "date": "Tue, 17 Nov 2026 13:15:33 GMT",
-      "description": "没啥好说的，真是tm太逆天了莫名其妙ip被墙了 还是阿里云！！！？？？ 还是不能换ip的轻量云 目前除了博客几乎所有业务全部停摆了 包括中转 无语了 后期可能上cdn 最近考这事呢直接炸了啊 周六日再处理 对了 评论也不行了 !image.pnghttps://img.upxuu.com/images/2026/11/17/20261117211824878.webp !image.p",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "iPhone很实用的cardDAV技巧",
