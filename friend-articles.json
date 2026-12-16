@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-15T10:13:57.552Z",
+  "updated_at": "2026-12-16T04:49:53.642Z",
   "count": 179,
   "list": [
+    {
+      "title": "不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人",
+      "link": "https://bk.zhaozhiqiang.pw/1846.html",
+      "date": "Tue, 15 Dec 2026 13:07:25 +0000",
+      "description": "你能用 HID，是因为内核编译时已经焊进去了。可 /proc/config.gz 说 ACM 没开，dmesg 里 cdc_acm 却在绑定设备——配置文件和现状，到底信哪个？ 不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
+    {
+      "title": "我解决了博客评论实名认证问题",
+      "link": "https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/",
+      "date": "2026-12-15T20:27:08+08:00",
+      "description": "最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条\"基于移动电话号码\"的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
     {
       "title": "给我爷爷老房子送灭火器进门我愣了",
       "link": "https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/",
       "date": "2026-12-15T17:38:23+08:00",
-      "description": "我爷爷的老房子一直租给一个外地人，最近派出所上面检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。",
+      "description": "我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。",
       "site": "林子浩的日记",
       "siteUrl": "https://lzh1.cn/",
       "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
@@ -309,15 +327,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
     },
     {
-      "title": "Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑",
-      "link": "https://bk.zhaozhiqiang.pw/1812.html",
-      "date": "Sat, 05 Dec 2026 12:16:11 +0000",
-      "description": "512K 国产改版 PM3 Easy，固件停在 2016 年。升到 Iceman 主线要过四道坎：缺 DLL、误刷 RDV4 镜像丢端口、固件来源、客户端版本不匹配。附踩坑清单与 HF/LF 读卡位置。 Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
       "title": "一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核",
       "link": "https://bk.zhaozhiqiang.pw/1811.html",
       "date": "Sat, 05 Dec 2026 12:12:00 +0000",
@@ -358,15 +367,6 @@
       "link": "https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/",
       "date": "2026-12-04T17:42:12+08:00",
       "description": "我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
-      "title": "翻出一个大水杯我给灌了水",
-      "link": "https://lzh1.cn/fan-chu-yi-ge-da-shui-bei-wo-gei-guan-liao-shui/",
-      "date": "2026-12-03T18:15:40+08:00",
-      "description": "晚上我妈让我把她的理发推子找出来充上电，我翻着发现一个蓝色的袋子打开一看里面是夏日物资，有大水杯、冰丝围脖、防晒套袖、防水手机袋。 这应该是去年夏天饿了么送的夏日关怀物资领过来扔着就忘了，我把水杯洗干净灌上了温开水。",
       "site": "林子浩的日记",
       "siteUrl": "https://lzh1.cn/",
       "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
