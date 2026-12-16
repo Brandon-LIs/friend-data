@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-16T04:49:53.642Z",
+  "updated_at": "2026-12-16T15:44:37.190Z",
   "count": 179,
   "list": [
+    {
+      "title": "我的高中、家乡和 554 条观影记录",
+      "link": "https://mingblog.site/posts/blender-visual-notes/",
+      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "description": "十六岁那年，我在七星湖边拍下了朋友的背影。四年后，我把这张照片放进了短片的最后三秒。",
+      "site": "MingBlog",
+      "siteUrl": "https://mingblog.site/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
+    },
+    {
+      "title": "依旧是写无聊生活",
+      "link": "https://xfchannel.top/life/2026-12-16-%E4%BE%9D%E6%97%A7%E6%98%AF%E5%86%99%E6%97%A0%E8%81%8A%E7%94%9F%E6%B4%BB/",
+      "date": "2026-12-15T16:00:00.000Z",
+      "description": "没什么好说的，因为我的生活足够无聊，都没什么好写的，所以直接进主题吧。 原本我是写了一段开头，但是我没有保存就切到了其他页面，结果 CMS 并没有自动保存，气死我了。后面我再给它加自动保存吧 先从上周五说起。那天我像往常一样提前下课回到家，然后拿出手机搁那儿刷，因为周四周五提前下",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人",
       "link": "https://bk.zhaozhiqiang.pw/1846.html",
@@ -37,6 +55,15 @@
       "site": "AIOVTUE-雪",
       "siteUrl": "https://daily.yybb.us",
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "变化的一年：2026年终总结",
+      "link": "https://pinpe.top/posts/bye-2026/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "description": "随着赴日计划的进行和Agent智能的发展，我的人生轨迹已发生重大改变。",
+      "site": "Pinpe 的云端",
+      "siteUrl": "https://pinpe.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "紧急！waline被披露致命漏洞，可无密钥直接提权（CVE-2026-139984）",
@@ -444,15 +471,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08140007.webp"
     },
     {
-      "title": "【公告】评论区已恢复",
-      "link": "https://xfchannel.top/announcements/#2",
-      "date": "2026-11-28T16:29:00.000Z",
-      "description": "目前评论区已恢复且切换为 og:title 关联 有问题可以在Issues 反馈",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
-    },
-    {
       "title": "我的新博客主题",
       "link": "https://hehuang.site/p/hugo-wilderness-theme/",
       "date": "Sun, 29 Nov 2026 00:00:15 +0800",
@@ -703,15 +721,6 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
-    },
-    {
-      "title": "仅使用jQuery编写前端页面",
-      "link": "https://pinpe.top/posts/jq-page/",
-      "date": "Sun, 08 Nov 2026 00:00:00 GMT",
-      "description": "挑战仅使用jQuery编写整个前端页面",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "生活博客的意义",
@@ -1261,15 +1270,6 @@
       "site": "逸树の小屋",
       "siteUrl": "https://474029.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120001.webp"
-    },
-    {
-      "title": "从尚未竣工到绿树成荫：广汉中学新校园的这几年",
-      "link": "https://mingblog.site/posts/guanghan-school-campus-years/",
-      "date": "Sat, 08 Aug 2026 00:00:00 GMT",
-      "description": "一组按时间整理的照片，记录四川省广汉中学新校园从刚建成、逐步启用，到操场、礼堂和绿化慢慢完善的几年。",
-      "site": "MingBlog",
-      "siteUrl": "https://mingblog.site/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
     },
     {
       "title": "【26年31周记】琐事记",
