@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-17T09:06:55.920Z",
+  "updated_at": "2026-12-17T15:57:30.137Z",
   "count": 179,
   "list": [
+    {
+      "title": "我的手机里有 25 个 USB 功能：一份  functions/  目录的读法",
+      "link": "https://bk.zhaozhiqiang.pw/1859.html",
+      "date": "Thu, 17 Dec 2026 12:28:47 +0000",
+      "description": "那天晚上我在查 1846 那篇里的 state=not attached，查完了顺手做了一件本来只是好奇的事： [&#8230;] 我的手机里有 25 个 USB 功能：一份 functions/ 目录的读法 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
     {
       "title": "🍡 糯糯・Nuonuo 正式上线：一款软萌手帐风的 Halo 2.x 博客主题",
       "link": "https://wangxinyang.top/archives/serenity-mochi-zheng-shi-shang-xian-yi-kuan-ruan-meng-shou-zhang-feng-de-halo-2.x-bo-ke-zhu-ti-jie-shao-yu-pei-zhi-zhi-nan",
@@ -361,15 +370,6 @@
       "site": "高新炀的小站",
       "siteUrl": "https://gxy.cn.mt",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
-    },
-    {
-      "title": "一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核",
-      "link": "https://bk.zhaozhiqiang.pw/1811.html",
-      "date": "Sat, 05 Dec 2026 12:12:00 +0000",
-      "description": "网上教程都让你重编内核打开 CONFIG_USB_ACM。我连编五版、五次开机重启，最后发现官方 NetHunter 内核插上就出 /dev/ttyACM0。这篇是完整的反面教材，含五关踩坑记录与自查清单。 一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
     },
     {
       "title": "戒严声明",
