@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-18T03:15:15.862Z",
+  "updated_at": "2026-12-18T09:56:18.192Z",
   "count": 184,
   "list": [
+    {
+      "title": "艾雪周刊 V.24—小组件初体验",
+      "link": "https://daily.yybb.us/posts/weekly/24/",
+      "date": "Fri, 18 Dec 2026 15:40:42 +0800",
+      "description": "关于本刊 这是 艾雪期刊 的第 24 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
+      "site": "AIOVTUE-雪",
+      "siteUrl": "https://daily.yybb.us",
+      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
     {
       "title": "原创短篇讽刺小说《一切正常》",
       "link": "https://lcrworld.xyz/articles/89",
@@ -42,7 +51,7 @@
       "title": "依旧是写无聊生活",
       "link": "https://xfchannel.top/life/2026-12-16-%E4%BE%9D%E6%97%A7%E6%98%AF%E5%86%99%E6%97%A0%E8%81%8A%E7%94%9F%E6%B4%BB/",
       "date": "2026-12-15T16:00:00.000Z",
-      "description": "没什么好说的，因为我的生活足够无聊，都没什么好写的，所以直接进主题吧。 原本我是写了一段开头，但是我没有保存就切到了其他页面，结果 CMS 并没有自动保存，气死我了。后面我再给它加自动保存吧 先从上周五说起。那天我像往常一样提前下课回到家，然后拿出手机搁那儿刷，因为周四周五提前下",
+      "description": "没什么好说的，因为我的生活足够无聊，都没什么好写的，所以直接进主题吧。 原本我是写了一段开头，但是我没有保存就切到了其他页面，结果 CMS 并没有自动保存，气死我了。后面我再给它加自动保存吧。 先从上周五说起。那天我像往常一样提前下课回到家，然后拿出手机搁那儿刷，因为周四周五提前",
       "site": "xf_blog",
       "siteUrl": "https://xfchannel.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
@@ -523,15 +532,6 @@
       "site": "Chongxiの咖啡屋",
       "siteUrl": "https://xice.cx/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160008.webp"
-    },
-    {
-      "title": "艾雪周刊 V.21—提前更新啦!",
-      "link": "https://daily.yybb.us/posts/weekly/21/",
-      "date": "Thu, 26 Nov 2026 22:40:00 +0800",
-      "description": "关于本刊 这是 艾雪期刊 的第 21 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
-      "site": "AIOVTUE-雪",
-      "siteUrl": "https://daily.yybb.us",
-      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
       "title": "基于SolidworksMCP实现Solidworks AI工作流",
