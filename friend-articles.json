@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-19T03:08:00.664Z",
+  "updated_at": "2026-12-19T09:31:30.704Z",
   "count": 184,
   "list": [
+    {
+      "title": "什么，支付宝也做中转站送token了？？",
+      "link": "https://upxuu.com/posts/maas-antdigital/",
+      "date": "Sat, 19 Dec 2026 07:17:59 GMT",
+      "description": "是的你没看错，蚂蚁数科（支付宝背后那个蚂蚁）也开了大模型中转站，注册送 1000 积分，走邀请链接还能再拿 2000，DeepSeek、Qwen、GLM、Kimi 基本都有。",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
     {
       "title": "你的邮箱可能从GitHub泄露",
       "link": "https://upxuu.com/posts/github-email-private/",
@@ -352,15 +361,6 @@
       "site": "睿朗的小窝",
       "siteUrl": "https://iamcrl.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
-    },
-    {
-      "title": "一封写了三年的信",
-      "link": "https://upxuu.com/posts/to-mr-cui/",
-      "date": "Sun, 06 Dec 2026 15:21:23 GMT",
-      "description": "班主任节，语文组点名让我这个数学课代表给班主任写信。这封三年来第一次纯手写、没用 AI 辅助的信，写给了那个五点半就在班群发消息的人。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
     },
     {
       "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
