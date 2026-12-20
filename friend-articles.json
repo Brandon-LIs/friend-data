@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-20T12:59:24.845Z",
-  "count": 179,
+  "updated_at": "2026-12-20T17:37:39.575Z",
+  "count": 184,
   "list": [
+    {
+      "title": "我开发了Typecho的微语插件",
+      "link": "https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/",
+      "date": "2026-12-20T22:11:34+08:00",
+      "description": "微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
     {
       "title": "「说说」第一次用上下行对等4000M的带宽！",
       "link": "https://upxuu.com/talk/cuenb/",
@@ -451,15 +460,6 @@
       "site": "AIOVTUE-雪",
       "siteUrl": "https://daily.yybb.us",
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
-    },
-    {
-      "title": "今天又跟我姨夫因为油车电车讨论了起来",
-      "link": "https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/",
-      "date": "2026-12-04T17:42:12+08:00",
-      "description": "我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "用 XIAO ESP32-S3 Sense + 3D打印，从零手搓一个智能自行车尾灯（阶段性总结）",
@@ -1257,7 +1257,7 @@
       "title": "Twikoo 评论管理后台 魔改版 · 开源版1.0 重磅发布",
       "link": "https://wowtang.top/post/Twikoo-comment-management-1.0/",
       "date": "Wed, 12 Aug 2026 00:32:21 +0800",
-      "description": "Twikoo 评论管理后台 · 开源版 一个开箱即用的 Twikoo 评论系统管理面板 ，原版UI较简陋，我们提供美观、响应式的后台界面，支持评论审核、配置管理、数据导入导出、深色主题等特性。 无需额外安装 ，仅需一个 HTML 文件即可部署。 Github仓库： https://github.com/wowtang/Twikoo-comment-management :book: 项目简介 本项",
+      "description": "Twikoo 评论管理后台 · 开源版 一个开箱即用的 Twikoo 评论系统管理面板 ，原版UI较简陋，我们提供美观、响应式的后台界面，支持评论审核、配置管理、数据导入导出、深色主题等特性。 无需额外安装 ，仅需一个 HTML 文件即可部署。 Github仓库： https://github.com/wowtang/Twikoo-comment-management 📖 项目简介 本项目是一个",
       "site": "Sunrise.博客",
       "siteUrl": "https://wowtang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120008.webp"
@@ -1479,6 +1479,33 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
+      "title": "有端",
+      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
+      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
+      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
+      "title": "无端",
+      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
+      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
+      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
+      "title": "奇技淫巧之高中多选题拿分策略",
+      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
+      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
+      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1506,6 +1533,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
+      "title": "怀念",
+      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
+      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
+      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+    },
+    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1522,6 +1558,15 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
+    },
+    {
+      "title": "年前",
+      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
+      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
+      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
+      "site": "Tilawa Cesoil的小站",
+      "siteUrl": "https://www.tilawacesoil.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
