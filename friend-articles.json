@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:15:01.446Z",
+  "updated_at": "2026-12-20T06:47:15.550Z",
   "count": 184,
   "list": [
     {
@@ -10,6 +10,15 @@
       "site": "UpXuu's blog",
       "siteUrl": "https://upxuu.com",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "当学校网络屏蔽了网站一次校园网限制的探索与自救",
+      "link": "https://blog.cheymin.top/posts/acc2974/",
+      "date": "2026-12-19T15:41:02.024Z",
+      "description": "<a href=\"#前言\" class=\"headerlink\"",
+      "site": "Cheyminの小窝",
+      "siteUrl": "https://blog.cheymin.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10060002.webp"
     },
     {
       "title": "什么，支付宝也做中转站送token了？？",
@@ -894,6 +903,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
+      "title": "CYParser：从畅言登录日志里把账号捞出来",
+      "link": "https://yujingblog.top/CYParser/",
+      "date": "2026-10-17T00:00:00.000Z",
+      "description": "一个基于 Python + tkinter 的小工具，解析畅言智慧课堂授课助手 info.log 中的 SSO 登录记录，把教师账号、登录方式和 TGT 票据还原成可读的列表。",
+      "site": "YuJing的记忆终端",
+      "siteUrl": "https://www.yujingblog.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
+    },
+    {
       "title": "最近睡眠质量极差",
       "link": "https://whitebear.im/archives/29/",
       "date": "Fri, 16 Oct 2026 15:45:00 +0000",
@@ -1155,15 +1173,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08150008.webp"
     },
     {
-      "title": "敬我的暑假",
-      "link": "https://yujingblog.top/2026-08-31-%E6%95%AC%E6%88%91%E7%9A%84%E6%9A%91%E5%81%87/",
-      "date": "2026-08-31T00:00:00.000Z",
-      "description": "以一串 .bat 脚本的输出，致敬这个暑假——回锁 Bootloader，封存测试模式，带着清爽的心情走向九月。",
-      "site": "YuJing的记忆终端",
-      "siteUrl": "https://www.yujingblog.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
-    },
-    {
       "title": "【实测，使用梯子不一定能检测】在网站使用CF-CDN的情况下获取用户真实IP的方法",
       "link": "https://blog.firgt.cn/2026/08/29/get_real_ip/",
       "date": "Sat, 29 Aug 2026 04:36:18 +0000",
@@ -1279,15 +1288,6 @@
       "site": "小改学习志",
       "siteUrl": "https://www.haoyu233.com",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140007.webp"
-    },
-    {
-      "title": "使用Cloudflare部署Cap Standalone",
-      "link": "https://blog.cheymin.top/posts/a1b2c3d4/",
-      "date": "2026-08-06T18:00:00.000Z",
-      "description": "<a href=\"#使用-Cloudflare-部署-Cap-Standalone\" class=\"headerlink\" title=\"使用 Cloudflare 部署 Cap",
-      "site": "Cheyminの小窝",
-      "siteUrl": "https://blog.cheymin.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10060002.webp"
     },
     {
       "title": "中世纪并不“愚昧”：古希腊人早已算出地球周长",
