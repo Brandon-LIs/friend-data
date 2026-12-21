@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-21T06:00:26.371Z",
-  "count": 184,
+  "updated_at": "2026-12-21T14:22:11.718Z",
+  "count": 179,
   "list": [
+    {
+      "title": "晚上去市里吃饭了",
+      "link": "https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/",
+      "date": "2026-12-21T21:53:44+08:00",
+      "description": "今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙",
+      "link": "https://bk.zhaozhiqiang.pw/1862.html",
+      "date": "Mon, 21 Dec 2026 13:01:24 +0000",
+      "description": "192 这个数字有两条来路：32 个密钥槽 × 6 字节，或者 16 个扇区 × 12 字节。两条都成立，说明这个文件里没有一个字节是填充。它装着整张卡的全部钥匙，却没有一个字节用来记住自己属于谁——所以贴错卡它也不会报错，只会安静地失败。 192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
+    {
+      "title": "「说说」博客100k访问量留念~",
+      "link": "https://upxuu.com/talk/100k/",
+      "date": "Mon, 21 Dec 2026 11:17:53 GMT",
+      "description": "嗯对 大概就是这样吧 谢谢你们\\~ 明天有要阶段三考试了wwwwwwww !imagehttps://img.upxuu.com/images/2026/12/21/image746590.webp",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "简单发泄一下我对我们班班长的不满",
+      "link": "https://xfchannel.top/life/2026-12-21-%E7%AE%80%E5%8D%95%E5%8F%91%E6%B3%84%E4%B8%80%E4%B8%8B%E6%88%91%E5%AF%B9%E6%88%91%E4%BB%AC%E7%8F%AD%E7%8F%AD%E9%95%BF%E7%9A%84%E4%B8%8D%E6%BB%A1/",
+      "date": "2026-12-20T16:00:00.000Z",
+      "description": "说实话，怎么形容我们班班长呢？我想想，可能用“专制”来形容他挺合适的。 大家在学古代史的时候，有些君主会实行专制统治，世界史也是这样的。那为什么要用专制统治来形容他呢？简单来说，他基本上就是想干啥干啥，班主任不在他就是“王”的那种。 他每天必做的事就是环视我们班的卫生情况：“今天",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "我开发了Typecho的微语插件",
       "link": "https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/",
@@ -210,15 +246,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
-      "title": "把新文章自动推给 BlogsClub",
-      "link": "https://upxuu.com/posts/blogsclub-push/",
-      "date": "Sun, 13 Dec 2026 10:31:40 GMT",
-      "description": "BlogsClub 有主动推送接口，填两个密钥就能把文章推过去。我写了个单文件的 GitHub Actions 工作流，给 Astro 博客用，配置全在文件最上面。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "想成为人类",
       "link": "https://pinpe.top/posts/to-human/",
       "date": "Sun, 13 Dec 2026 00:00:00 GMT",
@@ -381,24 +408,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
-      "title": "我把AI写的小说做成了有声小说发到了喜马拉雅",
-      "link": "https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/",
-      "date": "2026-12-06T21:23:38+08:00",
-      "description": "最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
-      "title": "电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐",
-      "link": "https://bk.zhaozhiqiang.pw/1819.html",
-      "date": "Sun, 06 Dec 2026 10:51:43 +0000",
-      "description": "手机端折腾内核，桌面端完全不用。桌面 Kali 跑 PM3 只需三步：确认 /dev/ttyACM0、处理权限与 ModemManager 抢端口、自编客户端对齐固件版本。附故障对照表。 电脑版 Kali 上跑 Proxmark3：比手机简单，但有一处必须对齐 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
-    },
-    {
       "title": "警惕“一刀切” 驳谣言与造谣",
       "link": "https://lcrworld.xyz/articles/86",
       "date": "Sun, 06 Dec 2026 01:45:25 GMT",
@@ -469,15 +478,6 @@
       "site": "wangxinyang",
       "siteUrl": "https://wangxinyang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160006.webp"
-    },
-    {
-      "title": "我为什么从Voltip换回了Typeless",
-      "link": "https://xfchannel.top/tech/2026-12-01-%E6%88%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8EVoltip%E6%8D%A2%E5%9B%9E%E4%BA%86Typeless/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "description": "我记得之前写过一篇文章，讲为什么把我手机上的语音输入法换成了 Vlotip。最主要是因为我之前一直在用 Typeless，经常遇到闪退，导致我写了很长的文章全没了。 那我现在为什么要把它下回来呢？主要原因是我之前用的那个实在太难用了。它虽然有内置的语音识别模型和润色模型，而且没有",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": "最近使用AI的经历和感受",
@@ -1479,33 +1479,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1533,15 +1506,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1558,15 +1522,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
