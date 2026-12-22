@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:11:47.857Z",
+  "updated_at": "2026-12-22T03:26:06.433Z",
   "count": 184,
   "list": [
     {
@@ -492,7 +492,7 @@
       "title": "在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录",
       "link": "https://blog.liseezn.top/1062.html/",
       "date": "Sun, 29 Nov 2026 14:43:23 +0000",
-      "description": "记录在 1Panel 上落地 Keycloak 的两条路线：快速验证用商店模板，生产采用独立 PostgreSQL + Compose；重点处理反向代理、域名 issuer 与安全清理，附带登录循环等常见故障排查。 在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录 最先出现在 liseezn&#039;blog 。",
+      "description": "Keycloak 在 1Panel 上部署实录：对比应用商店一键安装与 Docker Compose 生产编排两条路线，记录 PostgreSQL、KC_HOSTNAME、反向代理 HTTPS、默认 admin 清理和登录循环排查，帮自托管服务搭统一 SSO 登录。 在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录 最先出现在 liseezn&#039",
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
@@ -699,7 +699,7 @@
       "title": "折腾了一圈，聊聊我在公网跑 DSH 的镜像选型与踩坑",
       "link": "https://blog.liseezn.top/1034.html/",
       "date": "Sun, 15 Nov 2026 14:53:03 +0000",
-      "description": "折腾公网部署 DeepSeek Harness（DSH）的真实记录。对比了 runzhliu、misaka-link、szczq 等主流社区镜像，最终选用纯净版。详细记录 1Panel/Compose 部署、解决权限 EACCES 报错、Nginx/SamWaf 反代 403 拦截，以及泛域名证书与 noVNC 浏览器安全暴露的实战踩坑。 折腾了一圈，聊聊我在公网跑 DSH 的镜像选型与踩坑 最先",
+      "description": "DSH 公网部署镜像选型实录：对比 runzhliu、misaka-link、szczq 等社区镜像，记录固定 GHCR 版本、noVNC 浏览器、Compose 权限、TRUSTED_HOSTS、反代 403 和泛域名证书踩坑，帮你少走弯路，公网跑 Agent 更稳。 折腾了一圈，聊聊我在公网跑 DSH 的镜像选型与踩坑 最先出现在 liseezn&#039;blog 。",
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
@@ -708,7 +708,7 @@
       "title": "Zeabur将关停！20个应用迁移1Panel实战复盘（含官方迁移Agent教程）",
       "link": "https://blog.liseezn.top/995.html/",
       "date": "Sun, 15 Nov 2026 03:28:09 +0000",
-      "description": "Zeabur 即将关服！本文基于20个应用真实迁移实战，详解导出Zeabur项目配置，迁移至自建服务器私有化部署。平台两次遭攻击是停运主因，官方发布Coding Agent迁出指南辅助用户迁移，降低搬家成本，包含避坑要点、迁移风险与托管平台私有化转型思路。 Zeabur将关停！20个应用迁移1Panel实战复盘（含官方迁移Agent教程） 最先出现在 liseezn&#039;blog 。",
+      "description": "Zeabur 将于2026年12月31日永久关停，本文复盘20个应用搬到1Panel的完整实战，包括项目YAML导出、数据库与文件双备份、私有镜像和环境变量避坑、零停机域名切换，并附官方迁移Agent指南要点与回滚窗口提醒。千万别卡截止日期。 Zeabur将关停！20个应用迁移1Panel实战复盘（含官方迁移Agent教程） 最先出现在 liseezn&#039;blog 。",
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
@@ -1023,7 +1023,7 @@
       "title": "随笔｜已严肃预购我的世界地下城2，聊两件披风",
       "link": "https://blog.liseezn.top/979.html/",
       "date": "Sun, 27 Sep 2026 11:59:20 +0000",
-      "description": "已经严肃预购《我的世界：地下城2》，坐等9月30日正式发售 。(其实部分地区29好就发售) 作为原版老玩家，最 [&#8230;] 随笔｜已严肃预购我的世界地下城2，聊两件披风 最先出现在 liseezn&#039;blog 。",
+      "description": "我的世界地下城2已严肃预购，本文分清扭曲披风与英雄披风的获取条件、截止时间和双端同步方式，提醒豪华版灵魂披风不能带回原版，也聊聊XGP首发、预购礼包与开荒期待，帮老玩家别领错限定奖励。先看清两件披风分别绑定预购窗口还是一代登录记录，再决定要不要为绝版外观提前下单。 随笔｜已严肃预购我的世界地下城2，聊两件披风 最先出现在 liseezn&#039;blog 。",
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
