@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-23T09:41:24.476Z",
+  "updated_at": "2026-12-23T16:58:24.020Z",
   "count": 184,
   "list": [
+    {
+      "title": "我与圣诞",
+      "link": "https://upxuu.com/posts/mary-christmas-2026/",
+      "date": "Wed, 23 Dec 2026 16:12:17 GMT",
+      "description": "在儿时，我并不知道圣诞节的来历，那时候也没有流行“不过洋节”的说法，但每年圣诞，都是很期盼的 大部分",
+      "site": "UpXuu's blog",
+      "siteUrl": "https://upxuu.com",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
+    },
+    {
+      "title": "2班的扎啤",
+      "link": "https://xfchannel.top/life/2026-12-23-2%E7%8F%AD%E7%9A%84%E6%89%8E%E5%95%A4/",
+      "date": "2026-12-22T16:00:00.000Z",
+      "description": "二班那一群扎啤。 晚上吃饭的时候，安念这个逼问我网站域名是什么。很奇怪，他为什么要这个时候问呢？ 所以我先保持沉默，想看看他到底要搞什么鬼 然后安念又说：“我要看，我现在就要看。”我又意识到这小子可能要在他们班白板上看。 一开始我其实是拒绝的，因为我觉得大庭广众看肯定尴尬，但后",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "我给这个博客换了个主题",
       "link": "https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/",
@@ -228,15 +246,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
-      "title": "紧急！waline被披露致命漏洞，可无密钥直接提权（CVE-2026-139984）",
-      "link": "https://upxuu.com/posts/waline-cve-2026-139984/",
-      "date": "Mon, 14 Dec 2026 13:09:00 GMT",
-      "description": "Waline 1.43.6 及以下版本存在 OAuth 回调致命漏洞 CVE-2026-139984，未认证一个请求即可拿到管理员权限。我的站 12 月 9 日晚已被打穿、评论全删。还没升级的站长立刻升级并轮换密钥。",
-      "site": "UpXuu's blog",
-      "siteUrl": "https://upxuu.com",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080002.jpg"
-    },
-    {
       "title": "一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么",
       "link": "https://bk.zhaozhiqiang.pw/1832.html",
       "date": "Mon, 14 Dec 2026 12:29:20 +0000",
@@ -424,15 +433,6 @@
       "site": "lcrworld's Blog",
       "siteUrl": "https://lcrworld.xyz",
       "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
-    },
-    {
-      "title": "一个由AI自动收录文章引起的风波，博客雷达文章收录",
-      "link": "https://xfchannel.top/life/2026-12-06-%E4%B8%80%E4%B8%AA%E7%94%B1AI%E8%87%AA%E5%8A%A8%E6%94%B6%E5%BD%95%E6%96%87%E7%AB%A0%E5%BC%95%E8%B5%B7%E7%9A%84%E9%A3%8E%E6%B3%A2/",
-      "date": "2026-12-05T16:00:00.000Z",
-      "description": "说实话，博客毕竟博客雷达并没有收录我的网站，而且我觉得 AI 也没什么理由收录我。 但一个个的，点视也跟他们没有什么关系。写吧，反正我也有在这个时间里面，我也有一定参与度嘛。 首先说一下博客雷达是什么东西。博客雷达就是一个 AI 自动收录博客和聚合站的东西。 聚合站多的是，但博客",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
       "title": "无泛读则窄，无精读则浅",
@@ -1481,7 +1481,7 @@
     {
       "title": "有端",
       "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
+      "date": "2026-02-01T02:44:53Z",
       "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
       "site": "Tilawa Cesoil的小站",
       "siteUrl": "https://www.tilawacesoil.top",
@@ -1490,7 +1490,7 @@
     {
       "title": "无端",
       "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
+      "date": "2026-02-01T02:44:32Z",
       "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
       "site": "Tilawa Cesoil的小站",
       "siteUrl": "https://www.tilawacesoil.top",
@@ -1499,7 +1499,7 @@
     {
       "title": "奇技淫巧之高中多选题拿分策略",
       "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
+      "date": "2026-01-30T16:00:03Z",
       "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
       "site": "Tilawa Cesoil的小站",
       "siteUrl": "https://www.tilawacesoil.top",
@@ -1535,7 +1535,7 @@
     {
       "title": "怀念",
       "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
+      "date": "2026-01-02T06:24:00Z",
       "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
       "site": "Tilawa Cesoil的小站",
       "siteUrl": "https://www.tilawacesoil.top",
@@ -1562,7 +1562,7 @@
     {
       "title": "年前",
       "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
+      "date": "2025-12-30T16:00:00Z",
       "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
       "site": "Tilawa Cesoil的小站",
       "siteUrl": "https://www.tilawacesoil.top",
