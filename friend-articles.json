@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-24T16:42:48.945Z",
-  "count": 174,
+  "updated_at": "2026-12-24T21:46:10.282Z",
+  "count": 184,
   "list": [
+    {
+      "title": "百度百科说我的词条包含色情低俗",
+      "link": "https://lzh1.cn/bai-du-bai-ke-shuo-wo-se-qing-di-su/",
+      "date": "2026-12-24T14:16:34+08:00",
+      "description": "我给自己喜欢的女明星通过网易云AI创作了一首歌，想着给歌做一个百度百科来提高知名度。 我一开始按单曲申请百度百科没给我过我提供了网易云音乐链接作为参考资料都不行，后来我改成了专辑提交结果百度百科跟我说暂不支持收录，还在基本信息栏把国语标注为含有色情低俗、敏感信息或其他违法内容。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
     {
       "title": "我与圣诞",
       "link": "https://upxuu.com/posts/mary-christmas-2026/",
@@ -30,6 +39,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
+      "title": "我给这个博客换了个主题",
+      "link": "https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/",
+      "date": "2026-12-22T20:51:57+08:00",
+      "description": "publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
       "title": "三个方框顶替了「静态」：我的等宽字体里，一个汉字都没有",
       "link": "https://bk.zhaozhiqiang.pw/1872.html",
       "date": "Tue, 22 Dec 2026 12:06:27 +0000",
@@ -46,6 +64,15 @@
       "site": "MingBlog",
       "siteUrl": "https://mingblog.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
+    },
+    {
+      "title": "晚上去市里吃饭了",
+      "link": "https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/",
+      "date": "2026-12-21T21:53:44+08:00",
+      "description": "今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙",
@@ -73,6 +100,15 @@
       "site": "xf_blog",
       "siteUrl": "https://xfchannel.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
+    {
+      "title": "我开发了Typecho的微语插件",
+      "link": "https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/",
+      "date": "2026-12-20T22:11:34+08:00",
+      "description": "微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "「说说」第一次用上下行对等4000M的带宽！",
@@ -190,6 +226,15 @@
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
       "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
+    {
+      "title": "我解决了博客评论实名认证问题",
+      "link": "https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/",
+      "date": "2026-12-15T20:27:08+08:00",
+      "description": "最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条\"基于移动电话号码\"的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
     },
     {
       "title": "文章小组件语法示例合集",
@@ -498,6 +543,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
     },
     {
+      "title": "十一月末记 | 校运会与杂记生活",
+      "link": "https://note.redcha.cn/archives/shi-yi-yue-mo-ji-xiao-yun-hui-yu-za-ji-sheng-huo",
+      "date": "Sat, 28 Nov 2026 09:16:45 GMT",
+      "description": "文章记录高中十一月的校园生活。校运会11月12日至13日举行，班级临时排练开幕式，男女生分别表演青海摇和sunshine，因风格特别获掌声，并以最短时间取得最高开幕式奖项。比赛包括铅球、百米、跳远、4×400米、1500米及后续3000米，未参赛者负责拍照，女生接力掉棒稍显遗憾。期中考表彰中班级获月考标兵班级，作者获进步特等奖。文中还写到网盘促销、银行卡未更新影响支付、DeepSeek使用受限等日",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
+    },
+    {
       "title": "深思熟虑，我还是决定继续使用自研Dusklight主题",
       "link": "https://blog.mcxiaochen.top/posts/p1705bae4/",
       "date": "Fri, 27 Nov 2026 17:30:00 GMT",
@@ -804,6 +858,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08290002.ico"
     },
     {
+      "title": "今天生日了！16岁快乐",
+      "link": "https://note.redcha.cn/archives/jin-tian-sheng-ri-liao-16sui-kuai-le",
+      "date": "Thu, 22 Oct 2026 14:07:41 GMT",
+      "description": "文章记录了作者的生日：周四住宿时在校门口与妈妈短暂见面，中午同学在宿舍用小面包和生日歌庆祝，晚上小蛋糕缓解学校疲惫与压力；周六计划正式庆生并与家人聚餐，后改期补过，收到手表和摆件。文末宣布彬红茶APP v3.0发布，站点域名解析改为直连源站、不再使用CDN加速，访问速度应明显提升，并附APP下载地址，读者可获知新版本及访问变化。",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
+    },
+    {
       "title": "ZZUCTF 平台渗透事件复盘报告",
       "link": "https://619.pp.ua/article/zzuctf-artex-pentest-doc",
       "date": "Tue, 20 Oct 2026 00:00:00 GMT",
@@ -838,6 +901,15 @@
       "site": "Sunrise.博客",
       "siteUrl": "https://wowtang.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120008.webp"
+    },
+    {
+      "title": "十月初记 | 国庆 花都融创/芙蓉度假区 + 广州莲花山",
+      "link": "https://note.redcha.cn/archives/shi-yue-chu-ji-guo-qing-hua-du-rong-chuang-fu-rong-du-jia-qu-guang-zhou-lian-hua-shan",
+      "date": "Sat, 17 Oct 2026 13:37:00 GMT",
+      "description": "这篇游记记录花都融创、芙蓉度假区和番禺莲花山等行程。融创室内冰雪场刷卡计时两小时，换装存物后实际约一个半小时，可玩冰雪滑板、轮胎滑道和冰滑梯，场景多但门票偏贵，未选滑雪套餐；门口有黄牛，工作人员提醒勿买。芙蓉度假区有山有水，灰塑博物馆展示立体非遗灰塑，作品价格高、制作耗时，馆内还有声控喷泉，周边农庄粤菜不错。作者还自制焦糖奶茶，国庆前做灯笼、月饼发霉；最后一天游莲花山，望海观音震撼，走三百多级楼梯",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
       "title": "CYParser：从畅言登录日志里把账号捞出来",
@@ -1020,6 +1092,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
     },
     {
+      "title": "九月末记 | 中秋安康+月饼活动 激情的时光",
+      "link": "https://note.redcha.cn/archives/jiu-yue-mo-ji-zhong-qiu-an-kang-yue-bing-huo-dong-ji-qing-de-shi-guang",
+      "date": "Fri, 25 Sep 2026 10:03:00 GMT",
+      "description": "中秋将至，某班班主任策划的月饼制作活动（全年级仅3个班开展），因考试调整至自习课进行，活动前设猜灯谜，同学分小组协作，因防粘粉不足、面饼量少出现操作状况，多数人完成月饼（有人偷吃），作者忘带成品。此外，彬红茶日记APP升级3.0，新增登录注册与精美UI，配套H5版本已完成，安卓应用编译约需1个月；此前丢失的近千条评论，已通过邮箱还原近200条，祝大家中秋快乐。",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
+    },
+    {
       "title": "刷机自动化脚本上线记",
       "link": "https://yujingblog.top/posts/%E6%8A%80%E6%9C%AF%E9%A1%B9%E7%9B%AE/%E5%88%B7%E6%9C%BA%E8%87%AA%E5%8A%A8%E5%8C%96%E8%84%9A%E6%9C%AC%E4%B8%8A%E7%BA%BF%E8%AE%B0/",
       "date": "2026-09-25T00:00:00.000Z",
@@ -1045,6 +1126,15 @@
       "site": "小改学习志",
       "siteUrl": "https://www.haoyu233.com",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140007.webp"
+    },
+    {
+      "title": "九月中记 | 高一的半个月",
+      "link": "https://note.redcha.cn/archives/jiu-yue-zhong-ji-gao-yi-de-ban-ge-yue",
+      "date": "Sat, 19 Sep 2026 04:23:13 GMT",
+      "description": "高一新生开学三周，数学难度提升，学校饭菜偏淡，身为重口的广东学生打算带辣酱。这届高一录取分创历史新高，学校抽调高三教师任教，实行3+1+2选科模式，语数外为必修，其余科目按排名赋分，需通过合格考拿毕业证。学校强制修社团学分，因社团少且系统卡顿，宿舍选了生物社团；校园大、老师友好，无小卖部，需周末进零食。国庆中秋若请3天假可获13天假，但高中大概率不安排，本周仅放1天补国庆。",
+      "site": "彬红茶日记",
+      "siteUrl": "https://note.redcha.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
       "title": "周记：开学第一、二周",
