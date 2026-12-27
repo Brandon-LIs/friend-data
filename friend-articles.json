@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-27T02:09:08.460Z",
-  "count": 184,
+  "updated_at": "2026-12-27T09:07:47.375Z",
+  "count": 179,
   "list": [
+    {
+      "title": "【原创】2026抖音创作年度回忆",
+      "link": "https://notes.iamcrl.cn/posts/2026-tiktok/",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "description": "抖音自动生成的2026年度报告视频",
+      "site": "睿朗的小窝",
+      "siteUrl": "https://iamcrl.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
+    },
+    {
+      "title": "Muse 邀请码还剩 3 次，先到先得",
+      "link": "https://yujingblog.top/muse-invite/",
+      "date": "2026-12-27T00:00:00.000Z",
+      "description": "我的 Muse 邀请码 PJZT5R 还剩 3 次兑换机会，先到先得。新号加入后 48 小时内在设置里兑换。",
+      "site": "YuJing的记忆终端",
+      "siteUrl": "https://www.yujingblog.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
+    },
     {
       "title": "『年度总结』2027，向新而行",
       "link": "https://blog.ybrc.top/archives/20261226_1",
@@ -636,7 +654,7 @@
       "title": "『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文",
       "link": "https://blog.ybrc.top/archives/20261122_1",
       "date": "Sun, 22 Nov 2026 04:14:24 GMT",
-      "description": "从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。",
+      "description": "学生作文“借鉴”方式随时代变迁：小学时抄百度范文，曾因连错别字都照搬被老师当众批评，班级甚至形成“避开第一篇”的抄袭流程；高中议论文课堂上，学生转而依赖AI生成，讨论“豆包”“DeepSeek”等工具及提示词技巧，需手动改得生硬以避免“不像自己”。从“怕一模一样”到“怕不像自己”，工具与作弊痕迹随时代演变，那个连错别字都抄得整齐的抄袭时代已成过去。",
       "site": "拥抱日出的小屋",
       "siteUrl": "https://blog.byside.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08210004.webp"
@@ -676,15 +694,6 @@
       "site": "合荒小站",
       "siteUrl": "https://hehuang.site/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08120004.webp"
-    },
-    {
-      "title": "高中最后一次校运会",
-      "link": "https://notes.iamcrl.cn/posts/sports-meet/",
-      "date": "Sat, 21 Nov 2026 00:00:00 GMT",
-      "description": "一年一度的校运会！盼了许久的校运会终于被我们盼来了。这次校运会是我们高中的最后一次校运会，也是我们的最后一次中式校园运动会。 因为今年校运会碰上了深圳APEC会议，珠海市区被划入了禁飞区，所以没有航拍素材，我也没有好的摄影设备，就将就看一下吧！ 校运会总共三天：18号晚上开始，这一晚有十大歌手决赛、足球赛决赛、跳蚤市场；19号白天有开幕式、各种比赛，晚上有社团汇演和跳蚤市场，20号白天也是各种比赛",
-      "site": "睿朗的小窝",
-      "siteUrl": "https://iamcrl.cn",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
       "title": "毕业后回家还是选择大城市？",
@@ -1101,15 +1110,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
     },
     {
-      "title": "刷机自动化脚本上线记",
-      "link": "https://yujingblog.top/posts/%E6%8A%80%E6%9C%AF%E9%A1%B9%E7%9B%AE/%E5%88%B7%E6%9C%BA%E8%87%AA%E5%8A%A8%E5%8C%96%E8%84%9A%E6%9C%AC%E4%B8%8A%E7%BA%BF%E8%AE%B0/",
-      "date": "2026-09-25T00:00:00.000Z",
-      "description": "上次那三个脚本还是英文的，还得自己存成 bat。这次全部重写：全程中文提示、自动检测并安装驱动、全相对路径便携版，已经发到 GitHub 了。打不开 GitHub 的直接下百度网盘整包，解压双击就能用、还自带原厂镜像备份，文末附小白使用说明",
-      "site": "YuJing的记忆终端",
-      "siteUrl": "https://www.yujingblog.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10050010.webp"
-    },
-    {
       "title": "“吃石”现象——关于B站“良作无人问，聚众吃大份”的一种看法",
       "link": "https://blog.firgt.cn/2026/09/23/shits_in_bilibili/",
       "date": "Wed, 23 Sep 2026 06:35:02 +0000",
@@ -1479,33 +1479,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1533,15 +1506,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1558,15 +1522,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
