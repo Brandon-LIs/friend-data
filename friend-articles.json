@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:34:16.270Z",
+  "updated_at": "2026-12-29T08:58:27.876Z",
   "count": 179,
   "list": [
     {
@@ -140,7 +140,7 @@
     {
       "title": "三个方框顶替了「静态」：我的等宽字体里，一个汉字都没有",
       "link": "https://bk.zhaozhiqiang.pw/1872.html",
-      "date": "2026-12-22T12:06:27Z",
+      "date": "Tue, 22 Dec 2026 12:06:27 +0000",
       "description": "画配图时中文全变成了方框。换字体、查编码、怀疑 PIL 版本——全错。真正原因：选的等宽字体里一个汉字都没有。附一分钟判断法和混排正确写法。 三个方框顶替了「静态」：我的等宽字体里，一个汉字都没有 最先出现在 星宇安全实验室 。",
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
@@ -167,7 +167,7 @@
     {
       "title": "192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙",
       "link": "https://bk.zhaozhiqiang.pw/1862.html",
-      "date": "2026-12-21T13:01:24Z",
+      "date": "Mon, 21 Dec 2026 13:01:24 +0000",
       "description": "192 这个数字有两条来路：32 个密钥槽 × 6 字节，或者 16 个扇区 × 12 字节。两条都成立，说明这个文件里没有一个字节是填充。它装着整张卡的全部钥匙，却没有一个字节用来记住自己属于谁——所以贴错卡它也不会报错，只会安静地失败。 192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙 最先出现在 星宇安全实验室 。",
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
@@ -257,7 +257,7 @@
     {
       "title": "我的手机里有 25 个 USB 功能：一份  functions/  目录的读法",
       "link": "https://bk.zhaozhiqiang.pw/1859.html",
-      "date": "2026-12-17T12:28:47Z",
+      "date": "Thu, 17 Dec 2026 12:28:47 +0000",
       "description": "那天晚上我在查 1846 那篇里的 state=not attached，查完了顺手做了一件本来只是好奇的事： [&#8230;] 我的手机里有 25 个 USB 功能：一份 functions/ 目录的读法 最先出现在 星宇安全实验室 。",
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
@@ -293,7 +293,7 @@
     {
       "title": "不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人",
       "link": "https://bk.zhaozhiqiang.pw/1846.html",
-      "date": "2026-12-15T13:07:25Z",
+      "date": "Tue, 15 Dec 2026 13:07:25 +0000",
       "description": "你能用 HID，是因为内核编译时已经焊进去了。可 /proc/config.gz 说 ACM 没开，dmesg 里 cdc_acm 却在绑定设备——配置文件和现状，到底信哪个？ 不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人 最先出现在 星宇安全实验室 。",
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
@@ -320,7 +320,7 @@
     {
       "title": "一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么",
       "link": "https://bk.zhaozhiqiang.pw/1832.html",
-      "date": "2026-12-14T12:29:20Z",
+      "date": "Mon, 14 Dec 2026 12:29:20 +0000",
       "description": "手机插进电脑，设备管理器里多出一个 HID Keyboard Device，没有驱动安装、没有 UAC 弹窗。这篇不教用法，只讲清手机侧做了什么、电脑侧为何免驱、以及它为什么算不上漏洞。 一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么 最先出现在 星宇安全实验室 。",
       "site": "星宇安全实验室",
       "siteUrl": "https://bk.zhaozhiqiang.pw/",
