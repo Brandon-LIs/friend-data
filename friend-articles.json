@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-29T08:58:27.876Z",
+  "updated_at": "2026-12-29T16:56:28.493Z",
   "count": 179,
   "list": [
+    {
+      "title": "2026年度总结",
+      "link": "https://whitebear.im/archives/36/",
+      "date": "Tue, 29 Dec 2026 16:09:23 +0000",
+      "description": "今年到今天才开始动笔写年度总结，一点是忙，另外一点就是不知道写些什么，把零散的生活碎片糅合到年底做一次总结还是挺不容易的。 说说今年吧，今年和去年一样，工作、生活和网络冲浪。",
+      "site": "白熊自留地",
+      "siteUrl": "https://whitebear.im",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
+    },
+    {
+      "title": "插上线再敲 dmesg，关键那几行已经被冲掉了",
+      "link": "https://bk.zhaozhiqiang.pw/1880.html",
+      "date": "Tue, 29 Dec 2026 14:00:21 +0000",
+      "description": "插上板子，ls /dev/ttyACM0 有节点，一切正常。可回到 dmesg 里找那一行 cdc_acm，翻 [&#8230;] 插上线再敲 dmesg，关键那几行已经被冲掉了 最先出现在 星宇安全实验室 。",
+      "site": "星宇安全实验室",
+      "siteUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
+    },
+    {
+      "title": "我以为的快递他是挂号信",
+      "link": "https://lzh1.cn/wo-yi-wei-de-kuai-di-ta-shi-gua-hao-xin/",
+      "date": "2026-12-29T17:06:18+08:00",
+      "description": "有个东北的网友送我东西，我以为他寄快递就没有写具体门牌号，寄出后他还给了单号。 从昨天开始就卡在配送中，下午我打算问邮政快递客服告知我要打电话，我打电话反馈以后市邮政给我回电话。 邮政告诉我这是挂号信一般是送到村里由专门的配送员送上门，由于我没写详细的地址所以卡住了。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
+    {
+      "title": "明天就是元旦晚会了",
+      "link": "https://xfchannel.top/life/2026-12-29-%E6%98%8E%E5%A4%A9%E5%B0%B1%E6%98%AF%E5%85%83%E6%97%A6%E6%99%9A%E4%BC%9A%E4%BA%86/",
+      "date": "2026-12-28T16:00:00.000Z",
+      "description": "我知道我写了很多 life 分类的文章，但主要是开发东西的话，其实没有什么好写的，我也没有什么笔记类文章要发，只能写 life 呗。 正如标题所言，明天就是元旦晚会了，很多人精心准备的节目也即将开始，终于要展示了。 我这个人其实并不喜欢听别人唱歌，不喜欢唱歌这类节目，而比较喜欢小",
+      "site": "xf_blog",
+      "siteUrl": "https://xfchannel.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
+    },
     {
       "title": "收到了品牌方的礼物",
       "link": "https://lzh1.cn/shou-dao-liao-pin-pai-fang-de-li-wu/",
@@ -156,15 +192,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
     },
     {
-      "title": "晚上去市里吃饭了",
-      "link": "https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/",
-      "date": "2026-12-21T21:53:44+08:00",
-      "description": "今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "192 字节、32 个密钥槽、每槽 6 字节：key.bin 是一张卡的全部钥匙",
       "link": "https://bk.zhaozhiqiang.pw/1862.html",
       "date": "Mon, 21 Dec 2026 13:01:24 +0000",
@@ -282,15 +309,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08100009.webp"
     },
     {
-      "title": "依旧是写无聊生活",
-      "link": "https://xfchannel.top/life/2026-12-16-%E4%BE%9D%E6%97%A7%E6%98%AF%E5%86%99%E6%97%A0%E8%81%8A%E7%94%9F%E6%B4%BB/",
-      "date": "2026-12-15T16:00:00.000Z",
-      "description": "没什么好说的，因为我的生活足够无聊，都没什么好写的，所以直接进主题吧。 原本我是写了一段开头，但是我没有保存就切到了其他页面，结果 CMS 并没有自动保存，气死我了。后面我再给它加自动保存吧。 先从上周五说起。那天我像往常一样提前下课回到家，然后拿出手机搁那儿刷，因为周四周五提前",
-      "site": "xf_blog",
-      "siteUrl": "https://xfchannel.top/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
-    },
-    {
       "title": "不用编内核也能跑 HID：把内核的 USB 配置翻出来看，然后发现它在骗人",
       "link": "https://bk.zhaozhiqiang.pw/1846.html",
       "date": "Tue, 15 Dec 2026 13:07:25 +0000",
@@ -316,15 +334,6 @@
       "site": "Pinpe 的云端",
       "siteUrl": "https://pinpe.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
-    },
-    {
-      "title": "一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么",
-      "link": "https://bk.zhaozhiqiang.pw/1832.html",
-      "date": "Mon, 14 Dec 2026 12:29:20 +0000",
-      "description": "手机插进电脑，设备管理器里多出一个 HID Keyboard Device，没有驱动安装、没有 UAC 弹窗。这篇不教用法，只讲清手机侧做了什么、电脑侧为何免驱、以及它为什么算不上漏洞。 一根线插进电脑，手机就成了键盘：HID 注入到底在利用什么 最先出现在 星宇安全实验室 。",
-      "site": "星宇安全实验室",
-      "siteUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://jsd.oopss.top/uploads/2026/09090001.png"
     },
     {
       "title": "江苏联院五年制高职：多缴的学费，多读的两年中职",
@@ -1335,6 +1344,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
+      "title": "BlogsClub二周年快乐",
+      "link": "https://blog.elysium-stack.cn/posts/bc-2nd-anniversary/",
+      "date": "Wed, 22 Jul 2026 15:37:00 GMT",
+      "description": "BlogsClub二周年快乐，迟来的庆贺文与纪念品返图！",
+      "site": "ElysiumStack",
+      "siteUrl": "https://blog.elysium-stack.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
+    },
+    {
       "title": "今天是0721哦，Ciallo～(∠・ω< )⌒☆",
       "link": "https://blog.mcxiaochen.top/posts/2026-Ciallo/",
       "date": "Tue, 21 Jul 2026 07:21:00 GMT",
@@ -1470,33 +1488,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1506,6 +1497,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08120012.webp"
     },
     {
+      "title": "明日方舟终末地工具站汇总",
+      "link": "https://blog.elysium-stack.cn/posts/arknights-endfield-tools/",
+      "date": "Thu, 22 Jan 2026 11:19:00 GMT",
+      "description": "汇总明日方舟终末地相关工具网站，涵盖协议终端、基质规划器、量化计算器、排轴终端、互动地图、剧情检索、一图流、拼图解密、Wiki及MAA小助手等实用资源",
+      "site": "ElysiumStack",
+      "siteUrl": "https://blog.elysium-stack.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
+    },
+    {
       "title": "🌌 最终测试：超弦虚空接口",
       "link": "https://lemonadorable.github.io/blog/test-mdx",
       "date": "Sat, 10 Jan 2026 00:00:00 GMT",
@@ -1513,15 +1513,6 @@
       "site": "灵的梦境",
       "siteUrl": "https://lemonadorable.github.io/",
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
-    },
-    {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "Astro Theme Iris：打造个人知识管理系统",
@@ -1542,13 +1533,13 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
+      "title": "告别2025 迎接2026",
+      "link": "https://blog.elysium-stack.cn/posts/happy-new-year-2026/",
+      "date": "Mon, 29 Dec 2025 17:19:00 GMT",
+      "description": "2025年终总结，回顾博客建设、情感生活、明日方舟、旅行与演唱会等",
+      "site": "ElysiumStack",
+      "siteUrl": "https://blog.elysium-stack.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
     },
     {
       "title": "2025年末总结",
@@ -1560,6 +1551,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
+      "title": "2025.12.2 祝我生日快乐",
+      "link": "https://blog.elysium-stack.cn/posts/birthday-20251202/",
+      "date": "Tue, 02 Dec 2025 12:02:00 GMT",
+      "description": "生日感悟——学会与自己和解、学会珍惜、学会告别",
+      "site": "ElysiumStack",
+      "siteUrl": "https://blog.elysium-stack.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
+    },
+    {
       "title": "Uptime Kuma美化代码",
       "link": "https://www.memxb.top/archives/922",
       "date": "Sat, 01 Nov 2025 10:12:16 +0000",
@@ -1569,6 +1569,15 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
+      "title": "Elysium-Meting-Api公益服务",
+      "link": "https://blog.elysium-stack.cn/posts/elysium-meting-api/",
+      "date": "Sat, 11 Oct 2025 18:15:00 GMT",
+      "description": "基于Meting-API自建的公开音乐API服务，支持网易云、QQ音乐等多平台搜索与播放链接获取",
+      "site": "ElysiumStack",
+      "siteUrl": "https://blog.elysium-stack.cn",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
+    },
+    {
       "title": "为你的站点提速之开启BBR减少丢包",
       "link": "https://www.memxb.top/archives/909",
       "date": "Mon, 06 Oct 2025 10:05:30 +0000",
@@ -1576,15 +1585,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "近况",
-      "link": "https://whitebear.im/archives/21/",
-      "date": "Sun, 05 Oct 2025 14:08:00 +0000",
-      "description": "标题改了无数次，最后还是以“近况为题”吧",
-      "site": "白熊自留地",
-      "siteUrl": "https://whitebear.im",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
       "title": "2025年9月小结(水文)",
