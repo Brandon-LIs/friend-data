@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-30T03:11:28.742Z",
-  "count": 183,
+  "updated_at": "2026-12-30T11:01:54.455Z",
+  "count": 174,
   "list": [
+    {
+      "title": "小米 8 退役再就业：主线 Debian 13 7×24 服务器踩坑全记录",
+      "link": "https://blog.mcxiaochen.top/posts/mi8-debian-server/",
+      "date": "Wed, 30 Dec 2026 09:45:00 GMT",
+      "description": "骁龙 845 小米 8 刷纯主线 Debian 13 Trixie，手搓内核补丁修好 UFS / Wi-Fi / 充电 / 温控四大死穴，附五维跑分、压测数据与 AI-Agent-Native 开源仓库",
+      "site": "辰渊尘の博客",
+      "siteUrl": "https://blog.mcxiaochen.top/",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
+    },
+    {
+      "title": "博客三周年",
+      "link": "https://blog.liseezn.top/1456.html/",
+      "date": "Wed, 30 Dec 2026 04:38:57 +0000",
+      "description": "博客三周年，2023 年 12 月 30 日到今天 1096 天。五次搬家、46 篇文章、107 个友链，See~Friends 插件做到 3.6.1。这三年真正变化的，不只是服务器和文章数量，而是博客从一个记录搭建过程的地方，变成了自己维护的内容站点。 博客三周年 最先出现在 liseezn&#039;blog 。",
+      "site": "Liseezn'blog",
+      "siteUrl": "https://blog.liseezn.top",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
+    },
+    {
+      "title": "收到了东北网友寄的明信片",
+      "link": "https://lzh1.cn/shou-dao-liao-dong-bei-wang-you-ji-de-ming-xin-pian/",
+      "date": "2026-12-30T11:56:59+08:00",
+      "description": "上面有哈尔滨中央大街和冰雪大世界雪人的章。",
+      "site": "林子浩的日记",
+      "siteUrl": "https://lzh1.cn/",
+      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
+    },
     {
       "title": "2026年度总结",
       "link": "https://whitebear.im/archives/36/",
@@ -165,15 +192,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070001.webp"
     },
     {
-      "title": "我给这个博客换了个主题",
-      "link": "https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/",
-      "date": "2026-12-22T20:51:57+08:00",
-      "description": "publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。",
-      "site": "林子浩的日记",
-      "siteUrl": "https://lzh1.cn/",
-      "avatar": "https://jsd.oopss.top/twikoo/08150002.webp"
-    },
-    {
       "title": "三个方框顶替了「静态」：我的等宽字体里，一个汉字都没有",
       "link": "https://bk.zhaozhiqiang.pw/1872.html",
       "date": "Tue, 22 Dec 2026 12:06:27 +0000",
@@ -327,24 +345,6 @@
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
-      "title": "变化的一年：2026年终总结",
-      "link": "https://pinpe.top/posts/bye-2026/",
-      "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-      "description": "随着赴日计划的进行和Agent智能的发展，我的人生轨迹已发生重大改变。",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
-    },
-    {
-      "title": "江苏联院五年制高职：多缴的学费，多读的两年中职",
-      "link": "https://pinpe.top/posts/dilemma-of-five-year/",
-      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "description": "贯通培养为何变成贯通管理",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
-    },
-    {
       "title": "睿朗的小窝App正式发布！",
       "link": "https://notes.iamcrl.cn/posts/app-release/",
       "date": "Sun, 13 Dec 2026 14:05:00 GMT",
@@ -352,15 +352,6 @@
       "site": "睿朗的小窝",
       "siteUrl": "https://iamcrl.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
-    },
-    {
-      "title": "想成为人类",
-      "link": "https://pinpe.top/posts/to-human/",
-      "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-      "description": "为凑足班级人数被分配到乡村高中的新机器人春日乃，在校园孤立与暴力中，执拗地追寻着通过感受疼痛来“成为人类”的梦想。",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "最近写了一篇短篇讽刺小说",
@@ -442,15 +433,6 @@
       "site": "辰渊尘の博客",
       "siteUrl": "https://blog.mcxiaochen.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060004.webp"
-    },
-    {
-      "title": "一个即插即用、便携的AI网关：NinoPort",
-      "link": "https://pinpe.top/posts/ninoport/",
-      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "description": "NinoClaw虽然支持调用API，但既不纯净也不灵活，于是就写了个子集：NinoPort。",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "失眠",
@@ -559,15 +541,6 @@
       "site": "Liseezn'blog",
       "siteUrl": "https://blog.liseezn.top",
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
-    },
-    {
-      "title": "参加Grok Bot Hefei Meetup",
-      "link": "https://pinpe.top/posts/grok-bot-hefei-meetup/",
-      "date": "Sun, 29 Nov 2026 00:00:00 GMT",
-      "description": "那是一个课间，我的同学向我介绍了这个活动，我一看去了似乎也没啥坏处，就答应了下来。",
-      "site": "Pinpe 的云端",
-      "siteUrl": "https://pinpe.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08140008.webp"
     },
     {
       "title": "26年11月记",
@@ -1056,15 +1029,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
     },
     {
-      "title": "随笔｜博客搬家，换新VPS",
-      "link": "https://blog.liseezn.top/967.html/",
-      "date": "Sun, 27 Sep 2026 11:33:43 +0000",
-      "description": "VPS 博客搬家记录：把博客从Zeabur托管迁到独立VPS，对比腾讯新加坡线路与年付300多的香港机，记录备份、数据库导入、DNS切换、带宽观察与异地备份清单，看看便宜VPS能否稳定扛住日常访问。适合准备换服务器的站长参考。也记录迁移后晚高峰测速与后台响应观察。 随笔｜博客搬家，换新VPS 最先出现在 liseezn&#039;blog 。",
-      "site": "Liseezn'blog",
-      "siteUrl": "https://blog.liseezn.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08080003.webp"
-    },
-    {
       "title": "「站长信」202609 - 无题",
       "link": "https://wowtang.top/post/litter_202609/",
       "date": "Sun, 27 Sep 2026 10:30:21 +0800",
@@ -1479,33 +1443,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1533,15 +1470,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1558,15 +1486,6 @@
       "site": "默小班",
       "siteUrl": "https://www.memxb.top/",
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
-    },
-    {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
     },
     {
       "title": "告别2025 迎接2026",
