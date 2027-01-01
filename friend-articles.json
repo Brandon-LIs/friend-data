@@ -1,7 +1,34 @@
 {
-  "updated_at": "2027-01-01T01:30:53.201Z",
-  "count": 179,
+  "updated_at": "2027-01-01T08:48:04.506Z",
+  "count": 174,
   "list": [
+    {
+      "title": "艾雪周刊 V.26—辞旧迎新，元旦快乐！",
+      "link": "https://daily.yybb.us/posts/weekly/26/",
+      "date": "Fri, 01 Jan 2027 14:20:04 +0800",
+      "description": "关于本刊 这是 艾雪期刊 的第 26 期，作为一个独立系列进行更新，更新时间在周末，主要内容为周内内容汇集以及碎碎念，有时会分享一些有趣的项目，有时是一些生活的碎碎念",
+      "site": "AIOVTUE-雪",
+      "siteUrl": "https://daily.yybb.us",
+      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
+    },
+    {
+      "title": "BlogsClub发来的2026年度回忆",
+      "link": "https://whitebear.im/archives/38/",
+      "date": "Fri, 01 Jan 2027 03:39:00 +0000",
+      "description": "众所周知，BlogsClub在每年0点都会推送年度回忆（年终总结）邮件",
+      "site": "白熊自留地",
+      "siteUrl": "https://whitebear.im",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
+    },
+    {
+      "title": "2026年年度总结",
+      "link": "https://lcrworld.xyz/articles/91",
+      "date": "Fri, 01 Jan 2027 02:37:56 GMT",
+      "description": "2026年，我建了一个博客，失恋两次，考完生地小中考，做出一个安卓工具，最后给全班剪了一条四分钟的视频。",
+      "site": "lcrworld's Blog",
+      "siteUrl": "https://lcrworld.xyz",
+      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+    },
     {
       "title": "新年陈祝杂辞",
       "link": "https://iluc.cn/posts/2027-01-01-00/",
@@ -87,7 +114,7 @@
       "title": "十二月末记&2026年末总结&2027元旦快乐！",
       "link": "https://note.redcha.cn/archives/shi-er-yue-mo-ji-2026nian-mo-zong-jie",
       "date": "Wed, 30 Dec 2026 22:30:00 GMT",
-      "description": "文章为12月末近况与2026年度总结。作者临近期末模拟考，班级QQ农场将完成。年度回顾以中考为主线：初三走读让生活更有乐趣，妈妈陪住；经历长隆秋游、体育与艺考等密集考试，一模不理想仍未放弃，中考各科按时写完，英语结束初中生涯。毕业后拍毕业照、参加毕业晚餐，退租公寓不舍；中考成绩不错，进入二梯队学校，获第一台相机，暑假回小学并游川西。高中经历运动会、艺术节、月饼活动，面临文理分班，觉得同学不如初中纯",
+      "description": "本文是作者对2026年的回顾。年初备战中考，初三走读带来买早餐、帮同学代购、秋游长隆等乐趣；下学期考试密集，一模不理想但未放弃，中考后拍毕业照、吃毕业晚餐并退租公寓。成绩不错进入二梯队高中，获人生第一台相机。暑假回小学、游川西，最高到4700米。高一经历运动会、艺术节、月饼活动，面临文理分班，给高三成人礼写5页时光胶囊信，劳动课玩狼人杀并满16岁。全年听歌超1万分钟，作者感谢自己与父母，并预告清理",
       "site": "彬红茶日记",
       "siteUrl": "https://note.redcha.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100001.webp"
@@ -489,15 +516,6 @@
       "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
     },
     {
-      "title": "本站新增“想法”功能",
-      "link": "https://daily.yybb.us/posts/hugo-theme/aiovtue/think/",
-      "date": "Fri, 11 Dec 2026 16:12:45 +0800",
-      "description": "简介 雪在介绍 花墨 的时候，上上下下浏览了一遍，发现了很多有意思的设计，其中就包含本次借鉴的 想法 功能，在此感谢 再花 的创意，同时附上原文，大家可以看看 再花 设计这个功能的初衷 点我跳转花墨 至于雪嘛，只是单纯觉得好看，有新意，打算也复刻一份，但是苦于没有服务器，很多想法其实也没法直接用（再次心疼一波自己），目前基本已经完工，可以正常使用，简单介绍一下什么是“想法”，说白了就是给文本增加批",
-      "site": "AIOVTUE-雪",
-      "siteUrl": "https://daily.yybb.us",
-      "avatar": "https://r2tc.20030327.xyz/file/博客/主题/xGAV3car.webp"
-    },
-    {
       "title": "【投稿】20261210有感",
       "link": "https://notes.iamcrl.cn/posts/261210-winter-thoughts/",
       "date": "Thu, 10 Dec 2026 22:15:00 GMT",
@@ -561,28 +579,19 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08080004.webp"
     },
     {
-      "title": "警惕“一刀切” 驳谣言与造谣",
-      "link": "https://lcrworld.xyz/articles/86",
-      "date": "Sun, 06 Dec 2026 01:45:25 GMT",
-      "description": "对所有事“一刀切”，只会适得其反。",
-      "site": "lcrworld's Blog",
-      "siteUrl": "https://lcrworld.xyz",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10070002.webp"
+      "title": "开卷与经典：阅读的两翼",
+      "link": "https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html",
+      "date": "Sun, 06 Dec 2026 00:00:00 +0800",
+      "description": "一篇高中议论文，灵感来源：“有人说开卷有益，有人说必须读经典，你怎么看？”",
+      "site": "高新炀的小站",
+      "siteUrl": "https://gxy.cn.mt",
+      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
     },
     {
       "title": "无泛读则窄，无精读则浅",
       "link": "https://xinyang-gao.github.io/articles/无泛读则窄-无精读则浅.html",
       "date": "Sun, 06 Dec 2026 00:00:00 +0800",
       "description": "一篇高中议论文，灵感来源：“‘精读’和‘泛读’哪个好？”",
-      "site": "高新炀的小站",
-      "siteUrl": "https://gxy.cn.mt",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
-    },
-    {
-      "title": "开卷与经典：阅读的两翼",
-      "link": "https://xinyang-gao.github.io/articles/开卷与经典-阅读的两翼.html",
-      "date": "Sun, 06 Dec 2026 00:00:00 +0800",
-      "description": "一篇高中议论文，灵感来源：“有人说开卷有益，有人说必须读经典，你怎么看？”",
       "site": "高新炀的小站",
       "siteUrl": "https://gxy.cn.mt",
       "avatar": "https://jsd.oopss.top/uploads/2026/08100008.webp"
@@ -1452,33 +1461,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "有端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%9c%89%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:53 +0000",
-      "description": "怨有端，恨有名，散不开，涤不清。 锁环命中本无命，故事里，鄙人生。 结已定，果已成，挡不住，止不停。 阴雨晴时 [&#8230;] 有端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "无端",
-      "link": "https://www.tilawacesoil.top/poem/%e6%97%a0%e7%ab%af/",
-      "date": "Sun, 01 Feb 2026 02:44:32 +0000",
-      "description": "怨无端，恨无名，解不开，说不清。 锁环相扣命中命，故事里，看人生。 结无定，果无成，抓不住，流不停。 阴雨须待 [&#8230;] 无端 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
-      "title": "奇技淫巧之高中多选题拿分策略",
-      "link": "https://www.tilawacesoil.top/knowledge/%e5%a5%87%e6%8a%80%e6%b7%ab%e5%b7%a7%e4%b9%8b%e9%ab%98%e4%b8%ad%e5%a4%9a%e9%80%89%e9%a2%98%e6%8b%bf%e5%88%86%e7%ad%96%e7%95%a5/",
-      "date": "Fri, 30 Jan 2026 16:00:03 +0000",
-      "description": "突发奇想，分享一个没用的做题技巧。阅前提示，本文具有时效性，并且我也懒得更新（doge） 我们都知道，数学、物 [&#8230;] 奇技淫巧之高中多选题拿分策略 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "重生之我是蒟蒻打CTF-misc",
       "link": "https://619.pp.ua/article/ctf-personal-writeups-misc",
       "date": "Mon, 26 Jan 2026 00:00:00 GMT",
@@ -1506,15 +1488,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/08070002.gif"
     },
     {
-      "title": "怀念",
-      "link": "https://www.tilawacesoil.top/poem/%e6%80%80%e5%bf%b5/",
-      "date": "Fri, 02 Jan 2026 06:24:00 +0000",
-      "description": "我是多么、多么、多么地怀念从前啊。 从前的树，从前的风， 从前的月光和虫鸣。 你啊，为什么要改变？ 顺从了俗人 [&#8230;] 怀念 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "Astro Theme Iris：打造个人知识管理系统",
       "link": "https://lemonadorable.github.io/blog/astro-theme-iris",
       "date": "Fri, 02 Jan 2026 00:00:00 GMT",
@@ -1533,15 +1506,6 @@
       "avatar": "https://jsd.oopss.top/uploads/2026/10060001.png"
     },
     {
-      "title": "年前",
-      "link": "https://www.tilawacesoil.top/literature/%e5%b9%b4%e5%89%8d/",
-      "date": "Tue, 30 Dec 2025 16:00:00 +0000",
-      "description": "离2024年的除夕还有一个月的时候，学校对面的住宅区就开始燃起了碎炮。当傍晚西边只剩一条金边的时候，或在我们正 [&#8230;] 年前 最先出现在 Tilawa Cesoil的小站 。",
-      "site": "Tilawa Cesoil的小站",
-      "siteUrl": "https://www.tilawacesoil.top",
-      "avatar": "https://jsd.oopss.top/uploads/2026/08120003.png"
-    },
-    {
       "title": "告别2025 迎接2026",
       "link": "https://blog.elysium-stack.cn/posts/happy-new-year-2026/",
       "date": "Mon, 29 Dec 2025 17:19:00 GMT",
@@ -1549,15 +1513,6 @@
       "site": "ElysiumStack",
       "siteUrl": "https://blog.elysium-stack.cn",
       "avatar": "https://jsd.oopss.top/uploads/2026/08160009.webp"
-    },
-    {
-      "title": "2025年末总结",
-      "link": "https://whitebear.im/archives/22/",
-      "date": "Wed, 17 Dec 2025 13:56:00 +0000",
-      "description": "这是我第一次写年末总结，不是最后一次！回想上一次发文章已是十月份的事情了。时间过得很快，感觉眨眨眼的功夫就过完了一年四季。",
-      "site": "白熊自留地",
-      "siteUrl": "https://whitebear.im",
-      "avatar": "https://jsd.oopss.top/uploads/2026/10040006.jpg"
     },
     {
       "title": "2025.12.2 祝我生日快乐",
